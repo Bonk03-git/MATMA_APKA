@@ -1,0 +1,278 @@
+[
+ {
+  "id": "liczby",
+  "number": 1,
+  "title": "Liczby rzeczywiste",
+  "requirements": {
+   "P": [
+    "działania w zbiorze liczb rzeczywistych, w tym potęgowanie, pierwiastkowanie i logarytmowanie",
+    "proste dowody dotyczące podzielności liczb całkowitych i reszt z dzielenia",
+    "własności pierwiastków dowolnego stopnia, także nieparzystego z liczb ujemnych",
+    "związek pierwiastkowania z potęgowaniem, prawa działań na potęgach i pierwiastkach",
+    "monotoniczność potęgowania",
+    "przedziały liczbowe na osi",
+    "wartość bezwzględna: interpretacja i równania typu $|x+4|=5$",
+    "potęgi i pierwiastki w praktyce: procent składany, lokaty, kredyty",
+    "logarytm a potęga, logarytm iloczynu, ilorazu i potęgi"
+   ],
+   "R": [
+    "wzór na zamianę podstawy logarytmu"
+   ]
+  }
+ },
+ {
+  "id": "wyrazenia",
+  "number": 2,
+  "title": "Wyrażenia algebraiczne",
+  "requirements": {
+   "P": [
+    "wzory skróconego mnożenia: $(a+b)^2$, $(a-b)^2$, $a^2-b^2$",
+    "dodawanie, odejmowanie i mnożenie wielomianów jednej i wielu zmiennych",
+    "wyłączanie jednomianu poza nawias",
+    "mnożenie i dzielenie wyrażeń wymiernych"
+   ],
+   "R": [
+    "dzielenie wielomianu $W(x)$ przez dwumian $x-a$",
+    "rozkład wielomianu na czynniki: wspólny czynnik, grupowanie wyrazów",
+    "pierwiastki całkowite wielomianu o współczynnikach całkowitych",
+    "trójkąt Pascala i własności symbolu Newtona",
+    "wzory na $a^3\\pm b^3$, $a^n-b^n$, $(a+b)^n$ i $(a-b)^n$",
+    "dodawanie i odejmowanie wyrażeń wymiernych"
+   ]
+  }
+ },
+ {
+  "id": "rownania",
+  "number": 3,
+  "title": "Równania i nierówności",
+  "requirements": {
+   "P": [
+    "równoważne przekształcanie równań i nierówności",
+    "równania i nierówności liniowe sprzeczne oraz tożsamościowe",
+    "nierówności liniowe z jedną niewiadomą",
+    "równania i nierówności kwadratowe",
+    "równania wielomianowe $W(x)=0$ w postaci iloczynowej"
+   ],
+   "R": [
+    "równania i nierówności wielomianowe sprowadzalne do postaci iloczynowej",
+    "równania i nierówności wymierne sprowadzalne do liniowych lub kwadratowych",
+    "wzory Viète’a",
+    "równania i nierówności z wartością bezwzględną",
+    "równania i nierówności liniowe oraz kwadratowe z parametrem",
+    "równania wielomianowe sprowadzalne do kwadratowych, w tym dwukwadratowe",
+    "równania wymierne $\\dfrac{V(x)}{W(x)}=0$ w postaci iloczynowej"
+   ]
+  }
+ },
+ {
+  "id": "uklady",
+  "number": 4,
+  "title": "Układy równań",
+  "requirements": {
+   "P": [
+    "układy równań liniowych z dwiema niewiadomymi i ich interpretacja geometryczna",
+    "zadania tekstowe z układami równań"
+   ],
+   "R": [
+    "układy równań liniowych i kwadratowych z dwiema niewiadomymi"
+   ]
+  }
+ },
+ {
+  "id": "funkcje",
+  "number": 5,
+  "title": "Funkcje",
+  "requirements": {
+   "P": [
+    "funkcja jako jednoznaczne przyporządkowanie: opis, tabela, wykres, wzór",
+    "obliczanie wartości funkcji ze wzoru",
+    "odczytywanie i interpretowanie wartości z tabel, wykresów i wzorów",
+    "własności funkcji odczytywane z wykresu",
+    "współczynniki we wzorze funkcji liniowej",
+    "wyznaczanie wzoru funkcji liniowej",
+    "wykres funkcji kwadratowej",
+    "postać ogólna, kanoniczna i iloczynowa funkcji kwadratowej",
+    "wyznaczanie wzoru funkcji kwadratowej",
+    "największa i najmniejsza wartość funkcji kwadratowej w przedziale domkniętym",
+    "zastosowania funkcji liniowej i kwadratowej",
+    "przesunięcia wykresu: $y=f(x-a)$, $y=f(x)+b$",
+    "funkcja $f(x)=\\dfrac ax$ i proporcjonalność odwrotna",
+    "funkcja wykładnicza i logarytmiczna w zastosowaniach"
+   ],
+   "R": [
+    "wykresy $y=-f(x)$ i $y=f(-x)$",
+    "złożenia funkcji",
+    "dowodzenie monotoniczności funkcji zadanej wzorem"
+   ]
+  }
+ },
+ {
+  "id": "ciagi",
+  "number": 6,
+  "title": "Ciągi",
+  "requirements": {
+   "P": [
+    "wyrazy ciągu określonego wzorem ogólnym",
+    "początkowe wyrazy ciągu określonego rekurencyjnie",
+    "badanie, czy ciąg jest rosnący, czy malejący",
+    "sprawdzanie, czy ciąg jest arytmetyczny lub geometryczny",
+    "ciąg arytmetyczny: $n$-ty wyraz i suma $n$ początkowych wyrazów",
+    "ciąg geometryczny: $n$-ty wyraz i suma $n$ początkowych wyrazów",
+    "zadania z własnościami ciągów, także praktyczne"
+   ],
+   "R": [
+    "granice ciągów, twierdzenia o działaniach na granicach i o trzech ciągach",
+    "zbieżne szeregi geometryczne i ich suma"
+   ]
+  }
+ },
+ {
+  "id": "trygonometria",
+  "number": 7,
+  "title": "Trygonometria",
+  "requirements": {
+   "P": [
+    "sinus, cosinus i tangens kątów od $0^\\circ$ do $180^\\circ$, wartości dla $30^\\circ$, $45^\\circ$, $60^\\circ$",
+    "wzory $\\sin^2\\alpha+\\cos^2\\alpha=1$ oraz $\\operatorname{tg}\\alpha=\\dfrac{\\sin\\alpha}{\\cos\\alpha}$",
+    "twierdzenie cosinusów i wzór $P=\\tfrac12ab\\sin\\gamma$",
+    "rozwiązywanie trójkątów prostokątnych"
+   ],
+   "R": [
+    "miara łukowa",
+    "wykresy funkcji trygonometrycznych",
+    "okresowość funkcji trygonometrycznych",
+    "wzory redukcyjne",
+    "funkcje sumy i różnicy kątów oraz kątów podwojonych",
+    "równania trygonometryczne",
+    "twierdzenie sinusów",
+    "rozwiązywanie trójkątów"
+   ]
+  }
+ },
+ {
+  "id": "planimetria",
+  "number": 8,
+  "title": "Planimetria",
+  "sections": [
+   "Okrąg: promienie, cięciwy, styczne",
+   "Trójkąty: rodzaje, Pitagoras, cosinusy",
+   "Kąty w okręgu, łuk i wycinek",
+   "Twierdzenie Talesa i odwrotne",
+   "Podobieństwo, pola i obwody",
+   "Twierdzenie o dwusiecznej",
+   "Punkty szczególne trójkąta",
+   "Czworokąty: równoległobok, romb, trapez",
+   "Czworokąty wpisane i opisane",
+   "Wielokąty foremne",
+   "Pola figur i trygonometria",
+   "Dowody geometryczne"
+  ],
+  "requirements": {
+   "P": [
+    "promienie, średnice, długości cięciw i odcinków stycznych, także z twierdzenia Pitagorasa",
+    "trójkąty ostrokątne, prostokątne i rozwartokątne; naprzeciw większego kąta leży dłuższy bok",
+    "wielokąty foremne i ich podstawowe własności",
+    "kąty i przekątne w prostokątach, równoległobokach, rombach i trapezach",
+    "kąty wpisane i środkowe",
+    "pole wycinka koła i długość łuku",
+    "twierdzenie Talesa",
+    "cechy podobieństwa trójkątów",
+    "obwody i pola figur podobnych",
+    "punkty szczególne trójkąta i ich własności",
+    "dowody geometryczne",
+    "funkcje trygonometryczne w obliczaniu długości i pól"
+   ],
+   "R": [
+    "czworokąty wpisane w okrąg i opisane na okręgu",
+    "twierdzenie odwrotne do twierdzenia Talesa"
+   ]
+  }
+ },
+ {
+  "id": "analityczna",
+  "number": 9,
+  "title": "Geometria analityczna na płaszczyźnie kartezjańskiej",
+  "requirements": {
+   "P": [
+    "wzajemne położenie prostych, punkt wspólny dwóch prostych",
+    "równanie prostej: postać kierunkowa i ogólna",
+    "odległość dwóch punktów",
+    "równanie okręgu $(x-a)^2+(y-b)^2=r^2$",
+    "obrazy okręgów i wielokątów w symetriach względem osi i początku układu"
+   ],
+   "R": [
+    "punkty wspólne prostej i okręgu",
+    "punkty wspólne dwóch okręgów",
+    "wektory: współrzędne, długość, dodawanie, mnożenie przez liczbę",
+    "prosta prostopadła do danej i prosta styczna do okręgu"
+   ]
+  }
+ },
+ {
+  "id": "stereometria",
+  "number": 10,
+  "title": "Stereometria",
+  "requirements": {
+   "P": [
+    "wzajemne położenie prostych w przestrzeni",
+    "kąt między prostą a płaszczyzną, kąt dwuścienny",
+    "kąty w graniastosłupach i ostrosłupach",
+    "kąty w walcach i stożkach",
+    "objętości i pola powierzchni brył, także z trygonometrią",
+    "objętości brył podobnych"
+   ],
+   "R": [
+    "twierdzenie o prostej prostopadłej do płaszczyzny i o trzech prostopadłych",
+    "przekroje sześcianu i ostrosłupów prawidłowych oraz ich pola"
+   ]
+  }
+ },
+ {
+  "id": "kombinatoryka",
+  "number": 11,
+  "title": "Kombinatoryka",
+  "requirements": {
+   "P": [
+    "zliczanie obiektów w prostych sytuacjach",
+    "reguły mnożenia i dodawania"
+   ],
+   "R": [
+    "permutacje, kombinacje i wariacje",
+    "symbol Newtona w zadaniach kombinatorycznych"
+   ]
+  }
+ },
+ {
+  "id": "prawdopodobienstwo",
+  "number": 12,
+  "title": "Rachunek prawdopodobieństwa i statystyka",
+  "requirements": {
+   "P": [
+    "prawdopodobieństwo w modelu klasycznym",
+    "średnia arytmetyczna i ważona, mediana, dominanta"
+   ],
+   "R": [
+    "prawdopodobieństwo warunkowe, całkowite i wzór Bayesa",
+    "schemat Bernoullego"
+   ]
+  }
+ },
+ {
+  "id": "rozniczkowy",
+  "number": 13,
+  "title": "Optymalizacja i rachunek różniczkowy",
+  "requirements": {
+   "P": [
+    "zadania optymalizacyjne z funkcją kwadratową"
+   ],
+   "R": [
+    "granice funkcji, także jednostronne",
+    "własność Darboux i istnienie miejsca zerowego",
+    "definicja pochodnej, interpretacja geometryczna i fizyczna",
+    "obliczanie pochodnych, w tym iloczynu, ilorazu i funkcji złożonej",
+    "pochodna a monotoniczność funkcji",
+    "zadania optymalizacyjne z pochodną"
+   ]
+  }
+ }
+]

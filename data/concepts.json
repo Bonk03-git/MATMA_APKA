@@ -1,0 +1,2569 @@
+[
+ {
+  "id": "cieciwa",
+  "chapter": "planimetria",
+  "section": 1,
+  "title": "Cięciwa i jej odległość od środka",
+  "formula_latex": "\\left(\\frac c2\\right)^2+d^2=r^2",
+  "explanation_latex": "<ul><li>Promień prostopadły do cięciwy <b>dzieli ją na połowy</b>. Symetralna każdej cięciwy przechodzi przez środek okręgu.</li><li>Wzór to twierdzenie Pitagorasa w trójkącie $OMA$, gdzie $M$ jest środkiem cięciwy.</li><li>Im dalej od środka leży cięciwa, tym jest krótsza. Równe cięciwy są jednakowo oddalone od środka.</li><li>Cięciwa oparta na kącie środkowym $\\alpha$ ma długość $c=2r\\sin\\frac{\\alpha}{2}$.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 1",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Okrąg o środku O z cięciwą AB, środkiem cięciwy M i promieniem OA",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"4\"/><line x1=\"140.8\" y1=\"363.8\" x2=\"519.2\" y2=\"363.8\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"285\" x2=\"330\" y2=\"363.8\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"330\" y1=\"285\" x2=\"140.8\" y2=\"363.8\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><polyline points=\"330,341.8 352,341.8 352,363.8\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><circle cx=\"330\" cy=\"285\" r=\"5\" fill=\"#172A46\"/><circle cx=\"330\" cy=\"363.8\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 304.0,
+     "y": 279.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "O"
+    },
+    {
+     "x": 115.0,
+     "y": 386.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 545.0,
+     "y": 386.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 330.0,
+     "y": 392.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "M"
+    },
+    {
+     "x": 225.0,
+     "y": 300.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "r"
+    },
+    {
+     "x": 352.0,
+     "y": 324.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "d"
+    },
+    {
+     "x": 235.0,
+     "y": 393.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "c/2"
+    }
+   ]
+  }
+ },
+ {
+  "id": "styczna-promien",
+  "chapter": "planimetria",
+  "section": 1,
+  "title": "Styczna jest prostopadła do promienia",
+  "formula_latex": "OA\\perp PA",
+  "explanation_latex": "<ul><li>Styczna do okręgu jest prostopadła do promienia poprowadzonego do punktu styczności.</li><li>W zadaniu ze styczną od razu dorysuj ten promień i szukaj trójkąta prostokątnego.</li><li>Dla punktu $P$ poza okręgiem: $|PA|=\\sqrt{|PO|^2-r^2}$.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 1",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Punkt P poza okręgiem i dwie styczne PA oraz PB, promienie OA i OB prostopadłe do stycznych",
+   "svg": "<circle cx=\"267.5\" cy=\"285\" r=\"187.5\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"4\"/><line x1=\"580\" y1=\"285\" x2=\"380\" y2=\"135\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"285\" x2=\"380\" y2=\"435\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"267.5\" y1=\"285\" x2=\"380\" y2=\"135\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"267.5\" y1=\"285\" x2=\"380\" y2=\"435\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"267.5\" y1=\"285\" x2=\"580\" y2=\"285\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><polyline points=\"366.8,152.6 384.4,165.8 397.6,148.2\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><polyline points=\"366.8,417.4 384.4,404.2 397.6,421.8\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><circle cx=\"267.5\" cy=\"285\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 244.0,
+     "y": 307.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "O"
+    },
+    {
+     "x": 606.0,
+     "y": 291.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "P"
+    },
+    {
+     "x": 380.0,
+     "y": 107.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 380.0,
+     "y": 463.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 341.0,
+     "y": 223.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "r"
+    },
+    {
+     "x": 494.0,
+     "y": 190.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "t"
+    }
+   ]
+  }
+ },
+ {
+  "id": "odcinki-stycznych",
+  "chapter": "planimetria",
+  "section": 1,
+  "title": "Odcinki stycznych z jednego punktu są równe",
+  "formula_latex": "|PA|=|PB|",
+  "explanation_latex": "<ul><li>Trójkąty $OAP$ i $OBP$ są prostokątne, mają wspólną przeciwprostokątną i równe promienie, więc są przystające.</li><li>Prosta $PO$ jest dwusieczną kąta $APB$ i symetralną odcinka $AB$.</li><li>W trójkącie o połowie obwodu $p$ odcinek stycznej z wierzchołka $A$ do okręgu wpisanego ma długość $p-a$, gdzie $a=|BC|$.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 1",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Punkt P poza okręgiem i dwie styczne PA oraz PB, promienie OA i OB prostopadłe do stycznych",
+   "svg": "<circle cx=\"267.5\" cy=\"285\" r=\"187.5\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"4\"/><line x1=\"580\" y1=\"285\" x2=\"380\" y2=\"135\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"285\" x2=\"380\" y2=\"435\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"267.5\" y1=\"285\" x2=\"380\" y2=\"135\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"267.5\" y1=\"285\" x2=\"380\" y2=\"435\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"267.5\" y1=\"285\" x2=\"580\" y2=\"285\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><polyline points=\"366.8,152.6 384.4,165.8 397.6,148.2\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><polyline points=\"366.8,417.4 384.4,404.2 397.6,421.8\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><circle cx=\"267.5\" cy=\"285\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 244.0,
+     "y": 307.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "O"
+    },
+    {
+     "x": 606.0,
+     "y": 291.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "P"
+    },
+    {
+     "x": 380.0,
+     "y": 107.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 380.0,
+     "y": 463.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 341.0,
+     "y": 223.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "r"
+    },
+    {
+     "x": 494.0,
+     "y": 190.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "t"
+    }
+   ]
+  }
+ },
+ {
+  "id": "okrag-dwusieczna",
+  "chapter": "planimetria",
+  "section": 1,
+  "title": "Środek okręgu stycznego do dwóch prostych",
+  "formula_latex": "\\operatorname{d}(S,k)=\\operatorname{d}(S,l)=r",
+  "explanation_latex": "<ul><li>Środek okręgu stycznego do ramion kąta leży na <b>dwusiecznej tego kąta</b>, bo jest równo oddalony od obu ramion.</li><li>Jeśli kąt ma miarę $\\alpha$, a wierzchołkiem jest $A$, to $|AS|=\\dfrac{r}{\\sin\\frac{\\alpha}{2}}$.</li><li>Dla kąta prostego: $|AS|=r\\sqrt2$.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 10",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Okrąg o środku S styczny do ramion kąta o wierzchołku A; środek leży na dwusiecznej",
+   "svg": "<circle cx=\"382.1\" cy=\"335.6\" r=\"140.9\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"4\"/><line x1=\"80\" y1=\"476.5\" x2=\"580\" y2=\"476.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"476.5\" x2=\"401.4\" y2=\"93.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"476.5\" x2=\"533.2\" y2=\"265.2\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"382.1\" y1=\"335.6\" x2=\"382.1\" y2=\"476.5\" stroke=\"#B9501A\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"382.1\" y1=\"335.6\" x2=\"274.2\" y2=\"245.1\" stroke=\"#B9501A\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><polyline points=\"382.1,454.5 360.1,454.5 360.1,476.5\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><polyline points=\"291,259.2 276.9,276.1 260,261.9\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><path d=\"M140 476.5 A60 60 0 0 0 134.4 451.2\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><path d=\"M143.4 446.9 A70 70 0 0 0 125 422.9\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><circle cx=\"382.1\" cy=\"335.6\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 56.0,
+     "y": 491.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 378.0,
+     "y": 306.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "S"
+    },
+    {
+     "x": 598.0,
+     "y": 477.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "k"
+    },
+    {
+     "x": 415.0,
+     "y": 79.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "l"
+    },
+    {
+     "x": 404.0,
+     "y": 406.5,
+     "size": 28,
+     "color": "#B9501A",
+     "text": "r"
+    },
+    {
+     "x": 342.0,
+     "y": 273.5,
+     "size": 28,
+     "color": "#B9501A",
+     "text": "r"
+    }
+   ]
+  }
+ },
+ {
+  "id": "polozenie-okregow",
+  "chapter": "analityczna",
+  "title": "Wzajemne położenie dwóch okręgów",
+  "formula_latex": "\\text{styczne zewnętrznie: } d=r_1+r_2",
+  "explanation_latex": "<ul><li>W układzie współrzędnych, dla środków $S_1=(x_1,y_1)$ i $S_2=(x_2,y_2)$: $d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2}$. Porównaj $d$ z sumą i różnicą promieni.</li><li>Niech $r_1\\ge r_2$, a $d$ będzie odległością środków. Rozłączne zewnętrznie: $d\\gt r_1+r_2$. Przecinające się: $r_1-r_2\\lt d\\lt r_1+r_2$.</li><li>Styczne wewnętrznie: $d=r_1-r_2\\gt0$. Jeden wewnątrz drugiego: $d\\lt r_1-r_2$.</li><li>Długość wspólnej stycznej zewnętrznej (między punktami styczności): $t=\\sqrt{d^2-(r_1-r_2)^2}$.</li><li>Punkty wspólne: odejmij równania okręgów stronami. Dostaniesz równanie prostej, a z niej i jednego z okręgów wyznaczysz punkty.</li></ul>",
+  "level": "R",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Dwa okręgi o promieniach 9 i 4 styczne zewnętrznie, wspólna styczna AB i mały okrąg styczny do obu okręgów oraz do prostej AB",
+   "svg": "<circle cx=\"254.4\" cy=\"285\" r=\"194.4\" fill=\"#0E7C86\" fill-opacity=\"0.07\" stroke=\"none\"/><circle cx=\"513.6\" cy=\"393\" r=\"86.4\" fill=\"#0E7C86\" fill-opacity=\"0.07\" stroke=\"none\"/><circle cx=\"409.9\" cy=\"448.3\" r=\"31.1\" fill=\"#B9501A\" fill-opacity=\"0.25\" stroke=\"none\"/><line x1=\"189.6\" y1=\"479.4\" x2=\"578.4\" y2=\"479.4\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"254.4\" cy=\"285\" r=\"194.4\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"5\"/><circle cx=\"513.6\" cy=\"393\" r=\"86.4\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"5\"/><circle cx=\"409.9\" cy=\"448.3\" r=\"31.1\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"5\"/><line x1=\"254.4\" y1=\"285\" x2=\"254.4\" y2=\"479.4\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"513.6\" y1=\"393\" x2=\"513.6\" y2=\"479.4\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"254.4\" y1=\"285\" x2=\"513.6\" y2=\"393\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><circle cx=\"254.4\" cy=\"479.4\" r=\"5\" fill=\"#172A46\"/><circle cx=\"513.6\" cy=\"479.4\" r=\"5\" fill=\"#172A46\"/><circle cx=\"254.4\" cy=\"285\" r=\"5\" fill=\"#172A46\"/><circle cx=\"513.6\" cy=\"393\" r=\"5\" fill=\"#172A46\"/><circle cx=\"409.9\" cy=\"448.3\" r=\"4\" fill=\"#B9501A\"/>",
+   "labels": [
+    {
+     "x": 248.0,
+     "y": 505.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 520.0,
+     "y": 505.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 224.5,
+     "y": 285.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "O₁"
+    },
+    {
+     "x": 541.5,
+     "y": 387.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "O₂"
+    },
+    {
+     "x": 158.0,
+     "y": 457.5,
+     "size": 30,
+     "color": "#172A46",
+     "text": "k"
+    },
+    {
+     "x": 410.0,
+     "y": 391.5,
+     "size": 30,
+     "color": "#B9501A",
+     "text": "ρ"
+    },
+    {
+     "x": 232.0,
+     "y": 382.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "9"
+    },
+    {
+     "x": 536.0,
+     "y": 436.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "4"
+    }
+   ]
+  },
+  "basis": "IX R 2"
+ },
+ {
+  "id": "potega-punktu",
+  "chapter": "planimetria",
+  "section": 1,
+  "title": "Potęga punktu względem okręgu",
+  "formula_latex": "|PA|^2=|PM|\\cdot|PN|",
+  "explanation_latex": "<ul><li>$PA$ jest styczną, a sieczna z punktu $P$ przecina okrąg w punktach $M$ i $N$.</li><li>Dowód: trójkąty $PAM$ i $PNA$ są podobne, bo mają wspólny kąt przy $P$ oraz $|\\sphericalangle PAM|=|\\sphericalangle PNA|$ (kąt między styczną a cięciwą).</li><li>Dla dwóch siecznych z punktu $P$: $|PM|\\cdot|PN|=|PK|\\cdot|PL|$.</li></ul>",
+  "level": "+",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Styczna PA i sieczna PN przecinająca okrąg w punktach M i N",
+   "svg": "<circle cx=\"423.8\" cy=\"285\" r=\"156.2\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"4\"/><line x1=\"80\" y1=\"285\" x2=\"352.7\" y2=\"424.2\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"285\" x2=\"532\" y2=\"172.3\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"352.7\" y1=\"424.2\" x2=\"275.3\" y2=\"236.3\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"352.7\" y1=\"424.2\" x2=\"532\" y2=\"172.3\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><circle cx=\"352.7\" cy=\"424.2\" r=\"5\" fill=\"#172A46\"/><circle cx=\"275.3\" cy=\"236.3\" r=\"5\" fill=\"#172A46\"/><circle cx=\"532\" cy=\"172.3\" r=\"5\" fill=\"#172A46\"/><circle cx=\"80\" cy=\"285\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 56.0,
+     "y": 285.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "P"
+    },
+    {
+     "x": 345.0,
+     "y": 452.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 263.0,
+     "y": 208.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "M"
+    },
+    {
+     "x": 552.0,
+     "y": 152.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "N"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pitagoras",
+  "chapter": "planimetria",
+  "section": 2,
+  "title": "Twierdzenie Pitagorasa",
+  "formula_latex": "a^2+b^2=c^2",
+  "explanation_latex": "<ul><li>$a$, $b$ to przyprostokątne, a $c$ to przeciwprostokątna.</li><li>Kąt prosty często trzeba najpierw zbudować: opuść wysokość albo dorysuj promień do punktu styczności.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 1",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt prostokątny ABC z kątem prostym przy C i wysokością CD na przeciwprostokątną AB",
+   "svg": "<polygon points=\"80,400.4 580,400.4 233.8,169.6\" fill=\"#0E7C86\" fill-opacity=\"0.12\" stroke=\"none\"/><line x1=\"80\" y1=\"400.4\" x2=\"580\" y2=\"400.4\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"400.4\" x2=\"233.8\" y2=\"169.6\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"233.8\" y1=\"169.6\" x2=\"80\" y2=\"400.4\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"233.8\" y1=\"169.6\" x2=\"233.8\" y2=\"400.4\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><polyline points=\"221.6,187.9 239.9,200.1 252.2,181.8\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><polyline points=\"233.8,382.4 251.8,382.4 251.8,400.4\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/>",
+   "labels": [
+    {
+     "x": 54.0,
+     "y": 414.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 606.0,
+     "y": 414.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 234.0,
+     "y": 142.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 234.0,
+     "y": 428.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    },
+    {
+     "x": 258.0,
+     "y": 285.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "h"
+    },
+    {
+     "x": 157.0,
+     "y": 428.5,
+     "size": 28,
+     "color": "#B9501A",
+     "text": "p"
+    },
+    {
+     "x": 407.0,
+     "y": 428.5,
+     "size": 28,
+     "color": "#B9501A",
+     "text": "q"
+    },
+    {
+     "x": 179.0,
+     "y": 299.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "b"
+    },
+    {
+     "x": 393.0,
+     "y": 306.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "a"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pitagoras-odwrotne",
+  "chapter": "planimetria",
+  "section": 2,
+  "title": "Twierdzenie odwrotne i rodzaj trójkąta",
+  "formula_latex": "c^2=a^2+b^2\\ \\Rightarrow\\ \\gamma=90^\\circ",
+  "explanation_latex": "<ul><li>Niech $c$ będzie najdłuższym bokiem. Gdy $c^2\\lt a^2+b^2$, trójkąt jest ostrokątny, a gdy $c^2\\gt a^2+b^2$, rozwartokątny.</li><li>Trójkąt o bokach $a$, $b$, $c$ istnieje, gdy każdy bok jest krótszy od sumy dwóch pozostałych.</li><li>Naprzeciw większego kąta leży dłuższy bok.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 2",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt ABC z bokami a, b, c oraz kątem γ przy wierzchołku C",
+   "svg": "<polygon points=\"80,393.7 580,393.7 385.6,176.3\" fill=\"#0E7C86\" fill-opacity=\"0.12\" stroke=\"none\"/><line x1=\"80\" y1=\"393.7\" x2=\"580\" y2=\"393.7\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"393.7\" x2=\"385.6\" y2=\"176.3\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"385.6\" y1=\"176.3\" x2=\"80\" y2=\"393.7\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M353 199.5 A40 40 0 0 0 412.2 206.1\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/>",
+   "labels": [
+    {
+     "x": 54.0,
+     "y": 408.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 606.0,
+     "y": 408.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 386.0,
+     "y": 148.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 463.0,
+     "y": 302.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "a"
+    },
+    {
+     "x": 248.0,
+     "y": 306.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "b"
+    },
+    {
+     "x": 330.0,
+     "y": 367.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "c"
+    },
+    {
+     "x": 386.0,
+     "y": 240.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "γ"
+    }
+   ]
+  }
+ },
+ {
+  "id": "wysokosc-prostokatny",
+  "chapter": "planimetria",
+  "section": 2,
+  "title": "Wysokość w trójkącie prostokątnym",
+  "formula_latex": "h^2=p\\cdot q",
+  "explanation_latex": "<ul><li>Wysokość z wierzchołka kąta prostego dzieli przeciwprostokątną na odcinki $p=|AD|$ i $q=|DB|$.</li><li>Trójkąty $ACD$, $CBD$ i $ABC$ są podobne. Stąd także $b^2=c\\cdot p$ i $a^2=c\\cdot q$.</li><li>Z pola liczonego na dwa sposoby: $ab=ch$.</li></ul>",
+  "level": "P",
+  "basis": "dowody P 7",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt prostokątny ABC z kątem prostym przy C i wysokością CD na przeciwprostokątną AB",
+   "svg": "<polygon points=\"80,400.4 580,400.4 233.8,169.6\" fill=\"#0E7C86\" fill-opacity=\"0.12\" stroke=\"none\"/><line x1=\"80\" y1=\"400.4\" x2=\"580\" y2=\"400.4\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"400.4\" x2=\"233.8\" y2=\"169.6\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"233.8\" y1=\"169.6\" x2=\"80\" y2=\"400.4\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"233.8\" y1=\"169.6\" x2=\"233.8\" y2=\"400.4\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><polyline points=\"221.6,187.9 239.9,200.1 252.2,181.8\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><polyline points=\"233.8,382.4 251.8,382.4 251.8,400.4\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/>",
+   "labels": [
+    {
+     "x": 54.0,
+     "y": 414.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 606.0,
+     "y": 414.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 234.0,
+     "y": 142.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 234.0,
+     "y": 428.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    },
+    {
+     "x": 258.0,
+     "y": 285.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "h"
+    },
+    {
+     "x": 157.0,
+     "y": 428.5,
+     "size": 28,
+     "color": "#B9501A",
+     "text": "p"
+    },
+    {
+     "x": 407.0,
+     "y": 428.5,
+     "size": 28,
+     "color": "#B9501A",
+     "text": "q"
+    },
+    {
+     "x": 179.0,
+     "y": 299.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "b"
+    },
+    {
+     "x": 393.0,
+     "y": 306.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "a"
+    }
+   ]
+  }
+ },
+ {
+  "id": "trojkaty-szczegolne",
+  "chapter": "planimetria",
+  "section": 2,
+  "title": "Trójkąty 45°-45°-90° i 30°-60°-90°",
+  "formula_latex": "a,\\ a,\\ a\\sqrt2\\qquad a,\\ a\\sqrt3,\\ 2a",
+  "explanation_latex": "<ul><li>Pierwszy to połowa kwadratu, drugi to połowa trójkąta równobocznego.</li><li>W drugim najkrótszy bok leży naprzeciw kąta $30^\\circ$ i jest połową przeciwprostokątnej.</li><li>Wysokość trójkąta równobocznego o boku $a$: $\\dfrac{a\\sqrt3}{2}$.</li></ul>",
+  "level": "P",
+  "basis": "VII P 1",
+  "figure": null
+ },
+ {
+  "id": "trojkat-rownoramienny",
+  "chapter": "planimetria",
+  "section": 2,
+  "title": "Trójkąt równoramienny i jego oś symetrii",
+  "formula_latex": "|AC|=|BC|\\iff|\\sphericalangle A|=|\\sphericalangle B|",
+  "explanation_latex": "<ul><li>Wysokość opuszczona na podstawę jest jednocześnie środkową, dwusieczną i fragmentem symetralnej podstawy.</li><li>Punkty $O$, $I$, $G$, $H$ leżą na osi symetrii. Każdy punkt osi jest równo oddalony od końców podstawy.</li></ul>",
+  "level": "P",
+  "figure": null
+ },
+ {
+  "id": "przystawanie",
+  "chapter": "planimetria",
+  "section": 2,
+  "title": "Cechy przystawania trójkątów",
+  "formula_latex": "\\text{bbb}\\qquad\\text{bkb}\\qquad\\text{kbk}",
+  "explanation_latex": "<ul><li>Trójkąty są przystające, gdy mają równe: trzy boki, albo dwa boki i kąt między nimi, albo bok i dwa kąty do niego przyległe.</li><li>Z przystawania wynika równość wszystkich odpowiadających sobie boków i kątów. W dowodzie zawsze podaj cechę.</li></ul>",
+  "level": "P",
+  "figure": null
+ },
+ {
+  "id": "tw-cosinusow",
+  "chapter": "planimetria",
+  "section": 2,
+  "title": "Twierdzenie cosinusów",
+  "formula_latex": "c^2=a^2+b^2-2ab\\cos\\gamma",
+  "explanation_latex": "<ul><li>Używaj go, gdy znasz dwa boki i kąt między nimi albo trzy boki.</li><li>Kąt z trzech boków: $\\cos\\gamma=\\dfrac{a^2+b^2-c^2}{2ab}$. Znak cosinusa mówi, czy kąt jest ostry, prosty czy rozwarty.</li><li>Dla kąta rozwartego: $\\cos(180^\\circ-\\alpha)=-\\cos\\alpha$.</li></ul>",
+  "level": "P",
+  "basis": "VII P 3",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt ABC z bokami a, b, c oraz kątem γ przy wierzchołku C",
+   "svg": "<polygon points=\"80,393.7 580,393.7 385.6,176.3\" fill=\"#0E7C86\" fill-opacity=\"0.12\" stroke=\"none\"/><line x1=\"80\" y1=\"393.7\" x2=\"580\" y2=\"393.7\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"393.7\" x2=\"385.6\" y2=\"176.3\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"385.6\" y1=\"176.3\" x2=\"80\" y2=\"393.7\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M353 199.5 A40 40 0 0 0 412.2 206.1\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/>",
+   "labels": [
+    {
+     "x": 54.0,
+     "y": 408.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 606.0,
+     "y": 408.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 386.0,
+     "y": 148.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 463.0,
+     "y": 302.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "a"
+    },
+    {
+     "x": 248.0,
+     "y": 306.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "b"
+    },
+    {
+     "x": 330.0,
+     "y": 367.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "c"
+    },
+    {
+     "x": 386.0,
+     "y": 240.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "γ"
+    }
+   ]
+  }
+ },
+ {
+  "id": "tw-sinusow",
+  "chapter": "planimetria",
+  "section": 2,
+  "title": "Twierdzenie sinusów",
+  "formula_latex": "\\frac{a}{\\sin\\alpha}=\\frac{b}{\\sin\\beta}=\\frac{c}{\\sin\\gamma}=2R",
+  "explanation_latex": "<ul><li>$R$ to promień okręgu opisanego na trójkącie.</li><li>Używaj go, gdy znasz bok i dwa kąty albo gdy w zadaniu pojawia się promień okręgu opisanego.</li><li>Uwaga: z samego sinusa nie wiadomo, czy kąt jest ostry, czy rozwarty, bo $\\sin(180^\\circ-\\alpha)=\\sin\\alpha$.</li></ul>",
+  "level": "R",
+  "basis": "VII R 7",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt ABC z oznaczonymi bokami a, b, c i kątami α, β, γ oraz okręgiem opisanym",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"#0E7C86\" fill-opacity=\"0.03\" stroke=\"none\"/><polygon points=\"139.7,361.1 520.3,361.1 253.9,94.7\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-dasharray=\"9 8\"/><line x1=\"139.7\" y1=\"361.1\" x2=\"520.3\" y2=\"361.1\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"520.3\" y1=\"361.1\" x2=\"253.9\" y2=\"94.7\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"253.9\" y1=\"94.7\" x2=\"139.7\" y2=\"361.1\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M173.7 361.1 A34 34 0 0 0 153.1 329.9\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M496.3 337.1 A34 34 0 0 0 486.3 361.1\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M242 122.2 A30 30 0 0 0 275.1 115.9\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/>",
+   "labels": [
+    {
+     "x": 118.0,
+     "y": 377.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 542.0,
+     "y": 377.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 254.0,
+     "y": 67.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 370.0,
+     "y": 245.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "a"
+    },
+    {
+     "x": 175.0,
+     "y": 218.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "b"
+    },
+    {
+     "x": 330.0,
+     "y": 385.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "c"
+    }
+   ]
+  }
+ },
+ {
+  "id": "kat-wpisany-srodkowy",
+  "chapter": "planimetria",
+  "section": 3,
+  "title": "Kąt wpisany i środkowy",
+  "formula_latex": "|\\sphericalangle ACB|=\\tfrac12|\\sphericalangle AOB|",
+  "explanation_latex": "<ul><li>Kąt wpisany jest równy połowie kąta środkowego opartego na <b>tym samym łuku</b>.</li><li>Dowód: gdy promień $OC$ przedłużymy, trójkąty $OAC$ i $OBC$ są równoramienne, a kąt zewnętrzny jest sumą dwóch kątów wewnętrznych do niego nieprzyległych.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 5",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Okrąg o środku O z kątem środkowym AOB i kątami wpisanymi ACB oraz ADB opartymi na tym samym łuku",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"4\"/><line x1=\"330\" y1=\"285\" x2=\"162.1\" y2=\"402.6\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"330\" y1=\"285\" x2=\"497.9\" y2=\"402.6\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"365.6\" y1=\"83.1\" x2=\"162.1\" y2=\"402.6\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"365.6\" y1=\"83.1\" x2=\"497.9\" y2=\"402.6\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"212.4\" y1=\"117.1\" x2=\"162.1\" y2=\"402.6\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"212.4\" y1=\"117.1\" x2=\"497.9\" y2=\"402.6\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><path d=\"M294 310.2 A44 44 0 0 0 366 310.2\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M344.1 116.9 A40 40 0 0 0 380.9 120.1\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><path d=\"M205.5 156.5 A40 40 0 0 0 240.7 145.4\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><circle cx=\"330\" cy=\"285\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 136.0,
+     "y": 409.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 524.0,
+     "y": 409.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 380.0,
+     "y": 55.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 190.0,
+     "y": 93.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    },
+    {
+     "x": 330.0,
+     "y": 259.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "O"
+    },
+    {
+     "x": 330.5,
+     "y": 362.5,
+     "size": 30,
+     "color": "#B9501A",
+     "text": "2α"
+    },
+    {
+     "x": 368.0,
+     "y": 141.5,
+     "size": 30,
+     "color": "#0E7C86",
+     "text": "α"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ten-sam-luk",
+  "chapter": "planimetria",
+  "section": 3,
+  "title": "Kąty wpisane oparte na tym samym łuku",
+  "formula_latex": "|\\sphericalangle ACB|=|\\sphericalangle ADB|",
+  "explanation_latex": "<ul><li>Kąty wpisane oparte na tym samym łuku są równe, bo każdy jest połową tego samego kąta środkowego.</li><li>Odwrotnie: jeśli $C$ i $D$ leżą po tej samej stronie prostej $AB$ i widzą odcinek $AB$ pod równymi kątami, to $A$, $B$, $C$, $D$ leżą na jednym okręgu.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 5",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Okrąg o środku O z kątem środkowym AOB i kątami wpisanymi ACB oraz ADB opartymi na tym samym łuku",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"4\"/><line x1=\"330\" y1=\"285\" x2=\"162.1\" y2=\"402.6\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"330\" y1=\"285\" x2=\"497.9\" y2=\"402.6\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"365.6\" y1=\"83.1\" x2=\"162.1\" y2=\"402.6\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"365.6\" y1=\"83.1\" x2=\"497.9\" y2=\"402.6\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"212.4\" y1=\"117.1\" x2=\"162.1\" y2=\"402.6\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"212.4\" y1=\"117.1\" x2=\"497.9\" y2=\"402.6\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><path d=\"M294 310.2 A44 44 0 0 0 366 310.2\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M344.1 116.9 A40 40 0 0 0 380.9 120.1\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><path d=\"M205.5 156.5 A40 40 0 0 0 240.7 145.4\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><circle cx=\"330\" cy=\"285\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 136.0,
+     "y": 409.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 524.0,
+     "y": 409.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 380.0,
+     "y": 55.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 190.0,
+     "y": 93.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    },
+    {
+     "x": 330.0,
+     "y": 259.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "O"
+    },
+    {
+     "x": 330.5,
+     "y": 362.5,
+     "size": 30,
+     "color": "#B9501A",
+     "text": "2α"
+    },
+    {
+     "x": 368.0,
+     "y": 141.5,
+     "size": 30,
+     "color": "#0E7C86",
+     "text": "α"
+    }
+   ]
+  }
+ },
+ {
+  "id": "kat-na-srednicy",
+  "chapter": "planimetria",
+  "section": 3,
+  "title": "Kąt wpisany oparty na średnicy",
+  "formula_latex": "AB\\text{ – średnica}\\iff|\\sphericalangle ACB|=90^\\circ",
+  "explanation_latex": "<ul><li>Kąt wpisany jest prosty dokładnie wtedy, gdy opiera się na średnicy.</li><li>Jeśli dwa punkty widzą odcinek $AB$ pod kątem prostym, to leżą na okręgu o średnicy $AB$. To częsty klucz do dowodu.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 5",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt ABC z wysokościami AD i BE oraz okręgiem o średnicy AB przechodzącym przez D i E",
+   "svg": "<circle cx=\"330\" cy=\"319.2\" r=\"170.8\" fill=\"#0E7C86\" fill-opacity=\"0.04\" stroke=\"none\"/><polygon points=\"159.2,319.2 500.8,319.2 261.7,80\" fill=\"#0E7C86\" fill-opacity=\"0.06\" stroke=\"none\"/><circle cx=\"330\" cy=\"319.2\" r=\"170.8\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-dasharray=\"9 8\"/><line x1=\"159.2\" y1=\"319.2\" x2=\"500.8\" y2=\"319.2\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"500.8\" y1=\"319.2\" x2=\"261.7\" y2=\"80\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"261.7\" y1=\"80\" x2=\"159.2\" y2=\"319.2\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"159.2\" y1=\"319.2\" x2=\"330\" y2=\"148.3\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"500.8\" y1=\"319.2\" x2=\"212.2\" y2=\"195.5\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"148.3\" x2=\"212.2\" y2=\"195.5\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/>",
+   "labels": [
+    {
+     "x": 137.0,
+     "y": 335.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 523.0,
+     "y": 335.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 262.0,
+     "y": 52.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 354.0,
+     "y": 136.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    },
+    {
+     "x": 188.0,
+     "y": 183.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "E"
+    }
+   ]
+  }
+ },
+ {
+  "id": "styczna-cieciwa",
+  "chapter": "planimetria",
+  "section": 3,
+  "title": "Kąt między styczną a cięciwą",
+  "formula_latex": "|\\sphericalangle(\\text{styczna},AB)|=|\\sphericalangle ACB|",
+  "explanation_latex": "<ul><li>Kąt między styczną w punkcie $A$ a cięciwą $AB$ jest równy kątowi wpisanemu opartemu na łuku $AB$ leżącym wewnątrz tego kąta.</li><li>Dowód dla kąta ostrego $\\alpha$: styczna jest prostopadła do $OA$, więc $|\\sphericalangle OAB|=90^\\circ-\\alpha$. Zatem $|\\sphericalangle AOB|=2\\alpha$, a kąt wpisany ma miarę $\\alpha$.</li></ul>",
+  "level": "P",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Kąt α między styczną w punkcie A a cięciwą AB równy kątowi wpisanemu ACB",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"192.3\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"4\"/><line x1=\"80\" y1=\"477.3\" x2=\"580\" y2=\"477.3\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"477.3\" x2=\"510.7\" y2=\"219.2\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"182.7\" y1=\"161.4\" x2=\"330\" y2=\"477.3\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"182.7\" y1=\"161.4\" x2=\"510.7\" y2=\"219.2\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M376 477.3 A46 46 0 0 0 356.4 439.6\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><path d=\"M202.1 203.1 A46 46 0 0 0 228 169.4\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><circle cx=\"330\" cy=\"477.3\" r=\"5\" fill=\"#172A46\"/><circle cx=\"510.7\" cy=\"219.2\" r=\"5\" fill=\"#172A46\"/><circle cx=\"182.7\" cy=\"161.4\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 330.0,
+     "y": 505.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 537.0,
+     "y": 211.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 161.0,
+     "y": 143.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 402.0,
+     "y": 445.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "α"
+    },
+    {
+     "x": 255.0,
+     "y": 185.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "α"
+    }
+   ]
+  }
+ },
+ {
+  "id": "luk-wycinek",
+  "chapter": "planimetria",
+  "section": 3,
+  "title": "Długość łuku, pole wycinka i odcinka koła",
+  "formula_latex": "l=\\frac{\\alpha}{360^\\circ}\\cdot2\\pi r\\qquad P=\\frac{\\alpha}{360^\\circ}\\cdot\\pi r^2",
+  "explanation_latex": "<ul><li>W mierze łukowej (R): $l=\\alpha r$ oraz $P=\\tfrac12\\alpha r^2$.</li><li>Pole odcinka koła dla $\\alpha\\lt180^\\circ$ to pole wycinka minus pole trójkąta $OAB$, czyli minus $\\tfrac12r^2\\sin\\alpha$.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 6",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Okrąg z wycinkiem koła o kącie środkowym α, cięciwą AB i odcinkiem koła",
+   "svg": "<polygon points=\"330,285 522.6,214.9 515.8,198.4 507.5,182.5 497.9,167.4 487,153.2 475,140 461.8,128 447.6,117.1 432.5,107.5 416.6,99.2 400.1,92.4 383.1,87 365.6,83.1 347.9,80.8 330,80 312.1,80.8 294.4,83.1 276.9,87 259.9,92.4 243.4,99.2 227.5,107.5 212.4,117.1 198.2,128 185,140 173,153.2\" fill=\"#0E7C86\" fill-opacity=\"0.16\" stroke=\"none\"/><polygon points=\"522.6,214.9 515.8,198.4 507.5,182.5 497.9,167.4 487,153.2 475,140 461.8,128 447.6,117.1 432.5,107.5 416.6,99.2 400.1,92.4 383.1,87 365.6,83.1 347.9,80.8 330,80 312.1,80.8 294.4,83.1 276.9,87 259.9,92.4 243.4,99.2 227.5,107.5 212.4,117.1 198.2,128 185,140 173,153.2\" fill=\"#B9501A\" fill-opacity=\"0.28\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"4\"/><line x1=\"330\" y1=\"285\" x2=\"522.6\" y2=\"214.9\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"285\" x2=\"173\" y2=\"153.2\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"522.6\" y1=\"214.9\" x2=\"173\" y2=\"153.2\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M373.2 269.3 A46 46 0 0 0 294.8 255.4\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><circle cx=\"330\" cy=\"285\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 330.0,
+     "y": 313.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "O"
+    },
+    {
+     "x": 549.0,
+     "y": 211.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 147.0,
+     "y": 149.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 330.0,
+     "y": 215.0,
+     "size": 32,
+     "color": "#0E7C86",
+     "text": "α"
+    },
+    {
+     "x": 435.0,
+     "y": 272.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "r"
+    }
+   ]
+  }
+ },
+ {
+  "id": "tales",
+  "chapter": "planimetria",
+  "section": 4,
+  "title": "Twierdzenie Talesa",
+  "formula_latex": "AC\\parallel BD\\ \\Rightarrow\\ \\frac{|SA|}{|SB|}=\\frac{|SC|}{|SD|}",
+  "explanation_latex": "<ul><li>Proste równoległe odcinają na ramionach kąta odcinki proporcjonalne. Także $\\dfrac{|SA|}{|AB|}=\\dfrac{|SC|}{|CD|}$.</li><li>Długości samych równoległych odcinków porównuj przez podobieństwo: $\\dfrac{|AC|}{|BD|}=\\dfrac{|SA|}{|SB|}$.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 7",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Kąt o wierzchołku S przecięty dwiema prostymi równoległymi AC i BD",
+   "svg": "<polygon points=\"80,480.3 453.2,480.3 580,89.7\" fill=\"#0E7C86\" fill-opacity=\"0.07\" stroke=\"none\"/><line x1=\"80\" y1=\"480.3\" x2=\"453.2\" y2=\"480.3\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"480.3\" x2=\"580\" y2=\"89.7\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"328.8\" y1=\"480.3\" x2=\"413.3\" y2=\"219.9\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"453.2\" y1=\"480.3\" x2=\"580\" y2=\"89.7\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"328.8\" cy=\"480.3\" r=\"5\" fill=\"#172A46\"/><circle cx=\"453.2\" cy=\"480.3\" r=\"5\" fill=\"#172A46\"/><circle cx=\"413.3\" cy=\"219.9\" r=\"5\" fill=\"#172A46\"/><circle cx=\"580\" cy=\"89.7\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 56.0,
+     "y": 498.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "S"
+    },
+    {
+     "x": 329.0,
+     "y": 508.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 459.0,
+     "y": 508.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 385.0,
+     "y": 214.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 552.0,
+     "y": 84.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    }
+   ]
+  }
+ },
+ {
+  "id": "tales-odwrotne",
+  "chapter": "planimetria",
+  "section": 4,
+  "title": "Twierdzenie odwrotne do Talesa",
+  "formula_latex": "\\frac{|SA|}{|SB|}=\\frac{|SC|}{|SD|}\\ \\Rightarrow\\ AC\\parallel BD",
+  "explanation_latex": "<ul><li>Służy do <b>udowadniania równoległości</b>: pokaż równość dwóch stosunków i powołaj się na to twierdzenie.</li><li>Punkty $A$, $B$ leżą na jednym ramieniu, a $C$, $D$ na drugim.</li></ul>",
+  "level": "R",
+  "basis": "VIII R 2",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Kąt o wierzchołku S przecięty dwiema prostymi równoległymi AC i BD",
+   "svg": "<polygon points=\"80,480.3 453.2,480.3 580,89.7\" fill=\"#0E7C86\" fill-opacity=\"0.07\" stroke=\"none\"/><line x1=\"80\" y1=\"480.3\" x2=\"453.2\" y2=\"480.3\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"480.3\" x2=\"580\" y2=\"89.7\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"328.8\" y1=\"480.3\" x2=\"413.3\" y2=\"219.9\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"453.2\" y1=\"480.3\" x2=\"580\" y2=\"89.7\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"328.8\" cy=\"480.3\" r=\"5\" fill=\"#172A46\"/><circle cx=\"453.2\" cy=\"480.3\" r=\"5\" fill=\"#172A46\"/><circle cx=\"413.3\" cy=\"219.9\" r=\"5\" fill=\"#172A46\"/><circle cx=\"580\" cy=\"89.7\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 56.0,
+     "y": 498.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "S"
+    },
+    {
+     "x": 329.0,
+     "y": 508.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 459.0,
+     "y": 508.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 385.0,
+     "y": 214.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 552.0,
+     "y": 84.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    }
+   ]
+  }
+ },
+ {
+  "id": "srodki-bokow",
+  "chapter": "planimetria",
+  "section": 4,
+  "title": "Odcinek łączący środki boków trójkąta",
+  "formula_latex": "KL\\parallel AB,\\quad|KL|=\\tfrac12|AB|",
+  "explanation_latex": "<ul><li>$K$ i $L$ są środkami boków $AC$ i $BC$. Wynika to z podobieństwa w skali $\\tfrac12$.</li><li>Środki boków dowolnego czworokąta tworzą równoległobok: zastosuj ten fakt do trójkątów wyznaczonych przez przekątne.</li></ul>",
+  "level": "P",
+  "figure": null
+ },
+ {
+  "id": "podobienstwo",
+  "chapter": "planimetria",
+  "section": 5,
+  "title": "Cechy podobieństwa trójkątów",
+  "formula_latex": "\\text{kk}\\qquad\\text{bkb}\\qquad\\text{bbb}",
+  "explanation_latex": "<ul><li><b>kk</b>: dwa kąty równe. <b>bkb</b>: dwa boki proporcjonalne i równy kąt między nimi. <b>bbb</b>: trzy boki proporcjonalne.</li><li>Zapisuj wierzchołki w odpowiadającej sobie kolejności, wtedy proporcje odczytasz bez rysunku.</li><li>Typowe układy: prosta równoległa do boku, przekątne trapezu, trójkąty prostokątne ze wspólnym kątem ostrym.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 8",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Dwa podobne trójkąty ABC i A′B′C′ w skali 3/2",
+   "svg": "<polygon points=\"80,363 240,363 136,259\" fill=\"#0E7C86\" fill-opacity=\"0.12\" stroke=\"none\"/><polygon points=\"340,363 580,363 424,207\" fill=\"#B9501A\" fill-opacity=\"0.12\" stroke=\"none\"/><line x1=\"80\" y1=\"363\" x2=\"240\" y2=\"363\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"363\" x2=\"136\" y2=\"259\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"136\" y1=\"259\" x2=\"80\" y2=\"363\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"340\" y1=\"363\" x2=\"580\" y2=\"363\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"363\" x2=\"424\" y2=\"207\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"424\" y1=\"207\" x2=\"340\" y2=\"363\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M110 363 A30 30 0 0 0 94.2 336.6\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><path d=\"M370 363 A30 30 0 0 0 354.2 336.6\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/>",
+   "labels": [
+    {
+     "x": 74.0,
+     "y": 387.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 246.0,
+     "y": 387.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 136.0,
+     "y": 233.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 333.5,
+     "y": 387.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "A′"
+    },
+    {
+     "x": 585.5,
+     "y": 387.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "B′"
+    },
+    {
+     "x": 423.5,
+     "y": 181.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "C′"
+    },
+    {
+     "x": 160.0,
+     "y": 389.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "a"
+    },
+    {
+     "x": 460.0,
+     "y": 389.5,
+     "size": 28,
+     "color": "#B9501A",
+     "text": "ka"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pola-podobnych",
+  "chapter": "planimetria",
+  "section": 5,
+  "title": "Obwody i pola figur podobnych",
+  "formula_latex": "\\frac{L'}{L}=k\\qquad\\frac{P'}{P}=k^2",
+  "explanation_latex": "<ul><li>Wszystkie odpowiadające sobie długości (wysokości, promienie, obwody) mają stosunek $k$, a pola $k^2$.</li><li>Znasz pola? Skala to $k=\\sqrt{\\dfrac{P'}{P}}$.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 9",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Dwa podobne trójkąty ABC i A′B′C′ w skali 3/2",
+   "svg": "<polygon points=\"80,363 240,363 136,259\" fill=\"#0E7C86\" fill-opacity=\"0.12\" stroke=\"none\"/><polygon points=\"340,363 580,363 424,207\" fill=\"#B9501A\" fill-opacity=\"0.12\" stroke=\"none\"/><line x1=\"80\" y1=\"363\" x2=\"240\" y2=\"363\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"240\" y1=\"363\" x2=\"136\" y2=\"259\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"136\" y1=\"259\" x2=\"80\" y2=\"363\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"340\" y1=\"363\" x2=\"580\" y2=\"363\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"363\" x2=\"424\" y2=\"207\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"424\" y1=\"207\" x2=\"340\" y2=\"363\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M110 363 A30 30 0 0 0 94.2 336.6\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><path d=\"M370 363 A30 30 0 0 0 354.2 336.6\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/>",
+   "labels": [
+    {
+     "x": 74.0,
+     "y": 387.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 246.0,
+     "y": 387.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 136.0,
+     "y": 233.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 333.5,
+     "y": 387.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "A′"
+    },
+    {
+     "x": 585.5,
+     "y": 387.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "B′"
+    },
+    {
+     "x": 423.5,
+     "y": 181.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "C′"
+    },
+    {
+     "x": 160.0,
+     "y": 389.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "a"
+    },
+    {
+     "x": 460.0,
+     "y": 389.5,
+     "size": 28,
+     "color": "#B9501A",
+     "text": "ka"
+    }
+   ]
+  }
+ },
+ {
+  "id": "wspolna-wysokosc",
+  "chapter": "planimetria",
+  "section": 5,
+  "title": "Trójkąty o wspólnej wysokości",
+  "formula_latex": "\\frac{P(ABD)}{P(ADC)}=\\frac{|BD|}{|DC|}",
+  "explanation_latex": "<ul><li>Punkt $D$ leży na boku $BC$. Oba trójkąty mają tę samą wysokość z $A$, więc pola mają się do siebie jak podstawy.</li><li>W trapezie o podstawach $AB$ i $CD$ oraz punkcie przecięcia przekątnych $P$ trójkąty $APD$ i $BCP$ mają równe pola.</li></ul>",
+  "level": "P",
+  "figure": null
+ },
+ {
+  "id": "tw-dwusieczna",
+  "chapter": "planimetria",
+  "section": 6,
+  "title": "Twierdzenie o dwusiecznej",
+  "formula_latex": "\\frac{|AD|}{|DB|}=\\frac{|AC|}{|BC|}",
+  "explanation_latex": "<ul><li>$CD$ jest dwusieczną kąta $ACB$, a $D$ leży na boku $AB$. Dłuższy odcinek leży przy dłuższym boku.</li><li>Dowód z pól: $\\dfrac{|AD|}{|DB|}=\\dfrac{P(ACD)}{P(BCD)}=\\dfrac{\\frac12|AC|\\cdot|CD|\\sin\\frac{\\gamma}{2}}{\\frac12|BC|\\cdot|CD|\\sin\\frac{\\gamma}{2}}=\\dfrac{|AC|}{|BC|}$.</li></ul>",
+  "level": "P",
+  "basis": "dowody P 8",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt ABC z dwusieczną CD kąta przy wierzchołku C",
+   "svg": "<polygon points=\"80,396.5 580,396.5 237,173.5\" fill=\"#0E7C86\" fill-opacity=\"0.07\" stroke=\"none\"/><line x1=\"80\" y1=\"396.5\" x2=\"580\" y2=\"396.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"396.5\" x2=\"237\" y2=\"173.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"237\" y1=\"173.5\" x2=\"80\" y2=\"396.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"237\" y1=\"173.5\" x2=\"280\" y2=\"396.5\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M211.7 209.5 A44 44 0 0 0 245.4 216.7\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><path d=\"M245.4 216.7 A44 44 0 0 0 273.9 197.5\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><circle cx=\"280\" cy=\"396.5\" r=\"5\" fill=\"#B9501A\"/>",
+   "labels": [
+    {
+     "x": 56.0,
+     "y": 414.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 604.0,
+     "y": 414.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 237.0,
+     "y": 146.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 280.0,
+     "y": 424.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "D"
+    },
+    {
+     "x": 180.0,
+     "y": 299.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "b"
+    },
+    {
+     "x": 394.0,
+     "y": 306.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "a"
+    }
+   ]
+  }
+ },
+ {
+  "id": "srodek-opisanego",
+  "chapter": "planimetria",
+  "section": 7,
+  "title": "Środek okręgu opisanego",
+  "formula_latex": "|OA|=|OB|=|OC|=R",
+  "explanation_latex": "<ul><li>To punkt przecięcia <b>symetralnych boków</b>.</li><li>W trójkącie ostrokątnym leży wewnątrz, w rozwartokątnym na zewnątrz, a w prostokątnym jest <b>środkiem przeciwprostokątnej</b>: $R=\\dfrac c2$.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 10",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt ABC wpisany w okrąg, symetralne boków przecinają się w środku okręgu opisanego O",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"#0E7C86\" fill-opacity=\"0.05\" stroke=\"none\"/><polygon points=\"144.5,372.2 515.5,372.2 255.8,93.9\" fill=\"#0E7C86\" fill-opacity=\"0.06\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-dasharray=\"9 8\"/><line x1=\"144.5\" y1=\"372.2\" x2=\"515.5\" y2=\"372.2\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"515.5\" y1=\"372.2\" x2=\"255.8\" y2=\"93.9\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"255.8\" y1=\"93.9\" x2=\"144.5\" y2=\"372.2\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"372.2\" x2=\"330\" y2=\"285\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"385.7\" y1=\"233.1\" x2=\"330\" y2=\"285\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"200.1\" y1=\"233.1\" x2=\"330\" y2=\"285\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"285\" r=\"5\" fill=\"#B9501A\"/>",
+   "labels": [
+    {
+     "x": 122.0,
+     "y": 388.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 540.0,
+     "y": 388.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 256.0,
+     "y": 66.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 352.0,
+     "y": 307.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "O"
+    }
+   ]
+  }
+ },
+ {
+  "id": "srodek-wpisanego",
+  "chapter": "planimetria",
+  "section": 7,
+  "title": "Środek okręgu wpisanego",
+  "formula_latex": "\\operatorname{d}(I,AB)=\\operatorname{d}(I,BC)=\\operatorname{d}(I,CA)=r",
+  "explanation_latex": "<ul><li>To punkt przecięcia <b>dwusiecznych kątów</b>. Zawsze leży wewnątrz trójkąta.</li><li>Z trójkąta prostokątnego o przyprostokątnych $r$ i $p-a$ (odcinek stycznej z $A$): $\\operatorname{tg}\\dfrac{\\alpha}{2}=\\dfrac{r}{p-a}$.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 10",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt ABC z dwusieczną CD i okręgiem wpisanym, którego środek I leży na dwusiecznej",
+   "svg": "<polygon points=\"80,396.5 580,396.5 237,173.5\" fill=\"#0E7C86\" fill-opacity=\"0.06\" stroke=\"none\"/><circle cx=\"261.8\" cy=\"302.2\" r=\"94.3\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"261.8\" cy=\"302.2\" r=\"94.3\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"5\"/><line x1=\"80\" y1=\"396.5\" x2=\"580\" y2=\"396.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"396.5\" x2=\"237\" y2=\"173.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"237\" y1=\"173.5\" x2=\"80\" y2=\"396.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"237\" y1=\"173.5\" x2=\"280\" y2=\"396.5\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"261.8\" cy=\"302.2\" r=\"5\" fill=\"#172A46\"/><circle cx=\"280\" cy=\"396.5\" r=\"5\" fill=\"#B9501A\"/>",
+   "labels": [
+    {
+     "x": 56.0,
+     "y": 414.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 604.0,
+     "y": 414.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 237.0,
+     "y": 146.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 280.0,
+     "y": 424.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "D"
+    },
+    {
+     "x": 236.0,
+     "y": 302.5,
+     "size": 30,
+     "color": "#0E7C86",
+     "text": "I"
+    }
+   ]
+  }
+ },
+ {
+  "id": "srodek-ciezkosci",
+  "chapter": "planimetria",
+  "section": 7,
+  "title": "Środek ciężkości",
+  "formula_latex": "|AG|:|GD|=2:1",
+  "explanation_latex": "<ul><li>To punkt przecięcia <b>środkowych</b>. Dzieli każdą z nich w stosunku $2:1$, licząc od wierzchołka.</li><li>Odległość $G$ od boku to $\\tfrac13$ wysokości opuszczonej na ten bok.</li><li>Trzy środkowe dzielą trójkąt na sześć trójkątów o równych polach.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 10",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt z trzema środkowymi przecinającymi się w G oraz trzema wysokościami przecinającymi się w H",
+   "svg": "<polygon points=\"80,472.5 580,472.5 230,97.5\" fill=\"#0E7C86\" fill-opacity=\"0.05\" stroke=\"none\"/><line x1=\"80\" y1=\"472.5\" x2=\"580\" y2=\"472.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"472.5\" x2=\"230\" y2=\"97.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"97.5\" x2=\"80\" y2=\"472.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"472.5\" x2=\"405\" y2=\"285\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"472.5\" x2=\"155\" y2=\"285\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"97.5\" x2=\"330\" y2=\"472.5\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"472.5\" x2=\"347.2\" y2=\"223.1\" stroke=\"#B9501A\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"580\" y1=\"472.5\" x2=\"149\" y2=\"300.1\" stroke=\"#B9501A\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"230\" y1=\"97.5\" x2=\"230\" y2=\"472.5\" stroke=\"#B9501A\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><circle cx=\"296.7\" cy=\"347.5\" r=\"6\" fill=\"#0E7C86\"/><circle cx=\"230\" cy=\"332.5\" r=\"6\" fill=\"#B9501A\"/>",
+   "labels": [
+    {
+     "x": 58.0,
+     "y": 488.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 604.0,
+     "y": 488.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 230.0,
+     "y": 70.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 293.0,
+     "y": 374.0,
+     "size": 32,
+     "color": "#0E7C86",
+     "text": "G"
+    },
+    {
+     "x": 204.0,
+     "y": 322.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "H"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ortocentrum",
+  "chapter": "planimetria",
+  "section": 7,
+  "title": "Ortocentrum",
+  "formula_latex": "H=h_a\\cap h_b\\cap h_c",
+  "explanation_latex": "<ul><li>To punkt przecięcia prostych zawierających <b>wysokości</b>.</li><li>W trójkącie ostrokątnym leży wewnątrz, w prostokątnym jest wierzchołkiem kąta prostego, a w rozwartokątnym leży na zewnątrz.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 10",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt z trzema środkowymi przecinającymi się w G oraz trzema wysokościami przecinającymi się w H",
+   "svg": "<polygon points=\"80,472.5 580,472.5 230,97.5\" fill=\"#0E7C86\" fill-opacity=\"0.05\" stroke=\"none\"/><line x1=\"80\" y1=\"472.5\" x2=\"580\" y2=\"472.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"472.5\" x2=\"230\" y2=\"97.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"97.5\" x2=\"80\" y2=\"472.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"472.5\" x2=\"405\" y2=\"285\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"472.5\" x2=\"155\" y2=\"285\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"97.5\" x2=\"330\" y2=\"472.5\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"472.5\" x2=\"347.2\" y2=\"223.1\" stroke=\"#B9501A\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"580\" y1=\"472.5\" x2=\"149\" y2=\"300.1\" stroke=\"#B9501A\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"230\" y1=\"97.5\" x2=\"230\" y2=\"472.5\" stroke=\"#B9501A\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><circle cx=\"296.7\" cy=\"347.5\" r=\"6\" fill=\"#0E7C86\"/><circle cx=\"230\" cy=\"332.5\" r=\"6\" fill=\"#B9501A\"/>",
+   "labels": [
+    {
+     "x": 58.0,
+     "y": 488.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 604.0,
+     "y": 488.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 230.0,
+     "y": 70.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 293.0,
+     "y": 374.0,
+     "size": 32,
+     "color": "#0E7C86",
+     "text": "G"
+    },
+    {
+     "x": 204.0,
+     "y": 322.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "H"
+    }
+   ]
+  }
+ },
+ {
+  "id": "promien-opisanego",
+  "chapter": "planimetria",
+  "section": 7,
+  "title": "Promień okręgu opisanego na trójkącie",
+  "formula_latex": "R=\\frac{abc}{4P}",
+  "explanation_latex": "<ul><li>Wynika z $P=\\tfrac12ab\\sin\\gamma$ oraz $\\sin\\gamma=\\dfrac{c}{2R}$.</li><li>Gdy znasz bok i przeciwległy kąt, szybciej jest z twierdzenia sinusów: $R=\\dfrac{c}{2\\sin\\gamma}$.</li><li>Trójkąt równoboczny: $R=\\dfrac{a\\sqrt3}{3}$.</li></ul>",
+  "level": "P",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt ABC z oznaczonymi bokami a, b, c i kątami α, β, γ oraz okręgiem opisanym",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"#0E7C86\" fill-opacity=\"0.03\" stroke=\"none\"/><polygon points=\"139.7,361.1 520.3,361.1 253.9,94.7\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-dasharray=\"9 8\"/><line x1=\"139.7\" y1=\"361.1\" x2=\"520.3\" y2=\"361.1\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"520.3\" y1=\"361.1\" x2=\"253.9\" y2=\"94.7\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"253.9\" y1=\"94.7\" x2=\"139.7\" y2=\"361.1\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M173.7 361.1 A34 34 0 0 0 153.1 329.9\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M496.3 337.1 A34 34 0 0 0 486.3 361.1\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M242 122.2 A30 30 0 0 0 275.1 115.9\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/>",
+   "labels": [
+    {
+     "x": 118.0,
+     "y": 377.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 542.0,
+     "y": 377.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 254.0,
+     "y": 67.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 370.0,
+     "y": 245.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "a"
+    },
+    {
+     "x": 175.0,
+     "y": 218.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "b"
+    },
+    {
+     "x": 330.0,
+     "y": 385.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "c"
+    }
+   ]
+  }
+ },
+ {
+  "id": "promien-wpisanego",
+  "chapter": "planimetria",
+  "section": 7,
+  "title": "Promień okręgu wpisanego",
+  "formula_latex": "r=\\frac Pp,\\qquad p=\\frac{a+b+c}{2}",
+  "explanation_latex": "<ul><li>Dowód: pole trójkąta to suma pól trzech trójkątów o wierzchołku $I$ i wysokości $r$.</li><li>Wzór $P=r\\cdot p$ działa dla każdego wielokąta opisanego na okręgu ($p$ to połowa obwodu).</li><li>Trójkąt równoboczny: $r=\\dfrac{a\\sqrt3}{6}$.</li></ul>",
+  "level": "P",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt ABC z dwusieczną CD i okręgiem wpisanym, którego środek I leży na dwusiecznej",
+   "svg": "<polygon points=\"80,396.5 580,396.5 237,173.5\" fill=\"#0E7C86\" fill-opacity=\"0.06\" stroke=\"none\"/><circle cx=\"261.8\" cy=\"302.2\" r=\"94.3\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"261.8\" cy=\"302.2\" r=\"94.3\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"5\"/><line x1=\"80\" y1=\"396.5\" x2=\"580\" y2=\"396.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"396.5\" x2=\"237\" y2=\"173.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"237\" y1=\"173.5\" x2=\"80\" y2=\"396.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"237\" y1=\"173.5\" x2=\"280\" y2=\"396.5\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"261.8\" cy=\"302.2\" r=\"5\" fill=\"#172A46\"/><circle cx=\"280\" cy=\"396.5\" r=\"5\" fill=\"#B9501A\"/>",
+   "labels": [
+    {
+     "x": 56.0,
+     "y": 414.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 604.0,
+     "y": 414.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 237.0,
+     "y": 146.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 280.0,
+     "y": 424.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "D"
+    },
+    {
+     "x": 236.0,
+     "y": 302.5,
+     "size": 30,
+     "color": "#0E7C86",
+     "text": "I"
+    }
+   ]
+  }
+ },
+ {
+  "id": "r-prostokatny",
+  "chapter": "planimetria",
+  "section": 7,
+  "title": "Okrąg wpisany w trójkąt prostokątny",
+  "formula_latex": "r=\\frac{a+b-c}{2}",
+  "explanation_latex": "<ul><li>Przy kącie prostym powstaje kwadrat o boku $r$. Pozostałe odcinki stycznych to $a-r$ i $b-r$, a ich suma to $c$.</li><li>Odległość środka $I$ od wierzchołka kąta prostego: $r\\sqrt2$.</li></ul>",
+  "level": "P",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt prostokątny z okręgiem wpisanym i odcinkami stycznych równymi r oraz a − r i b − r",
+   "svg": "<polygon points=\"483.8,490 176.2,80 176.2,490\" fill=\"#0E7C86\" fill-opacity=\"0.06\" stroke=\"none\"/><circle cx=\"278.8\" cy=\"387.5\" r=\"102.5\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"278.8\" cy=\"387.5\" r=\"102.5\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"5\"/><line x1=\"483.8\" y1=\"490\" x2=\"176.2\" y2=\"80\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"176.2\" y1=\"80\" x2=\"176.2\" y2=\"490\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"176.2\" y1=\"490\" x2=\"483.8\" y2=\"490\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><polyline points=\"194.2,490 194.2,472 176.2,472\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><circle cx=\"278.8\" cy=\"387.5\" r=\"5\" fill=\"#172A46\"/><line x1=\"278.8\" y1=\"387.5\" x2=\"176.3\" y2=\"387.5\" stroke=\"#B9501A\" stroke-width=\"3\" stroke-dasharray=\"9 8\"/>",
+   "labels": [
+    {
+     "x": 506.0,
+     "y": 506.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 176.0,
+     "y": 52.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 154.0,
+     "y": 506.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 330.0,
+     "y": 464.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "b"
+    },
+    {
+     "x": 202.0,
+     "y": 285.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "a"
+    },
+    {
+     "x": 311.0,
+     "y": 299.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "c"
+    },
+    {
+     "x": 227.55,
+     "y": 367.5,
+     "size": 24,
+     "color": "#B9501A",
+     "text": "r"
+    }
+   ]
+  }
+ },
+ {
+  "id": "rownoleglobok",
+  "chapter": "planimetria",
+  "section": 8,
+  "title": "Równoległobok",
+  "formula_latex": "P=ah=ab\\sin\\alpha",
+  "explanation_latex": "<ul><li>Boki przeciwległe są równe i równoległe, przekątne się połowią, a kąty przy jednym boku dają razem $180^\\circ$.</li><li>Suma kwadratów przekątnych: $e^2+f^2=2(a^2+b^2)$.</li><li>Pole z przekątnych: $P=\\tfrac12ef\\sin\\varphi$. Ten wzór działa w każdym czworokącie wypukłym.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 4",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Równoległobok ABCD z kątem α i przekątnymi e i f oraz czworokąt wpisany w okrąg z przekątną AC",
+   "svg": "<polygon points=\"80,392.1 437.1,392.1 580,177.9 222.9,177.9\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><line x1=\"80\" y1=\"392.1\" x2=\"437.1\" y2=\"392.1\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"437.1\" y1=\"392.1\" x2=\"580\" y2=\"177.9\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"177.9\" x2=\"222.9\" y2=\"177.9\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"222.9\" y1=\"177.9\" x2=\"80\" y2=\"392.1\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"392.1\" x2=\"580\" y2=\"177.9\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"437.1\" y1=\"392.1\" x2=\"222.9\" y2=\"177.9\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M114 392.1 A34 34 0 0 0 98.9 363.9\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/>",
+   "labels": [
+    {
+     "x": 58.0,
+     "y": 408.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 459.0,
+     "y": 408.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 602.0,
+     "y": 162.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 201.0,
+     "y": 162.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    },
+    {
+     "x": 259.0,
+     "y": 416.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "a"
+    },
+    {
+     "x": 131.0,
+     "y": 272.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "b"
+    },
+    {
+     "x": 388.0,
+     "y": 281.0,
+     "size": 26,
+     "color": "#172A46",
+     "text": "S"
+    }
+   ]
+  }
+ },
+ {
+  "id": "romb",
+  "chapter": "planimetria",
+  "section": 8,
+  "title": "Romb, kwadrat i deltoid",
+  "formula_latex": "P=\\tfrac12ef",
+  "explanation_latex": "<ul><li>W rombie przekątne są prostopadłe, połowią się i dzielą kąty na połowy. Stąd $\\left(\\dfrac e2\\right)^2+\\left(\\dfrac f2\\right)^2=a^2$.</li><li>Pole rombu także: $P=ah=a^2\\sin\\alpha$.</li><li>W deltoidzie przekątne są prostopadłe, a jedna z nich leży na osi symetrii.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 4",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Romb ABCD z przekątnymi prostopadłymi, przecinającymi się w punkcie S, i kątem ostrym α",
+   "svg": "<polygon points=\"80,285 330,389.2 580,285 330,180.8\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><line x1=\"80\" y1=\"285\" x2=\"330\" y2=\"389.2\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"389.2\" x2=\"580\" y2=\"285\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"285\" x2=\"330\" y2=\"180.8\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"180.8\" x2=\"80\" y2=\"285\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"285\" x2=\"580\" y2=\"285\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"389.2\" x2=\"330\" y2=\"180.8\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><polyline points=\"348,285 348,267 330,267\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><path d=\"M116.9 300.4 A40 40 0 0 0 116.9 269.6\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><circle cx=\"330\" cy=\"285\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 56.0,
+     "y": 285.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 330.0,
+     "y": 415.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 604.0,
+     "y": 285.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 330.0,
+     "y": 155.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    },
+    {
+     "x": 352.0,
+     "y": 307.5,
+     "size": 28,
+     "color": "#172A46",
+     "text": "S"
+    },
+    {
+     "x": 205.0,
+     "y": 309.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "e/2"
+    },
+    {
+     "x": 304.0,
+     "y": 233.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "f/2"
+    },
+    {
+     "x": 195.0,
+     "y": 208.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "a"
+    }
+   ]
+  }
+ },
+ {
+  "id": "trapez",
+  "chapter": "planimetria",
+  "section": 8,
+  "title": "Trapez: kąty i pole",
+  "formula_latex": "P=\\tfrac12(a+b)h",
+  "explanation_latex": "<ul><li>Kąty przy tym samym ramieniu dają razem $180^\\circ$.</li><li>Przekątne dzielą się w stosunku podstaw: $\\dfrac{|AP|}{|PC|}=\\dfrac{|BP|}{|PD|}=\\dfrac{|AB|}{|CD|}$.</li><li>Technika: opuść wysokości i rozbij trapez na prostokąt i trójkąty prostokątne.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 4",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trapez ABCD z podstawami AB i CD oraz przekątnymi przecinającymi się w punkcie P",
+   "svg": "<polygon points=\"80,418.3 580,418.3 480,151.7 146.7,151.7\" fill=\"#0E7C86\" fill-opacity=\"0.07\" stroke=\"none\"/><line x1=\"80\" y1=\"418.3\" x2=\"580\" y2=\"418.3\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"418.3\" x2=\"480\" y2=\"151.7\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"480\" y1=\"151.7\" x2=\"146.7\" y2=\"151.7\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"146.7\" y1=\"151.7\" x2=\"80\" y2=\"418.3\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"80\" y1=\"418.3\" x2=\"480\" y2=\"151.7\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"418.3\" x2=\"146.7\" y2=\"151.7\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"320\" cy=\"258.3\" r=\"5\" fill=\"#B9501A\"/>",
+   "labels": [
+    {
+     "x": 56.0,
+     "y": 436.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 604.0,
+     "y": 436.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 504.0,
+     "y": 134.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 123.0,
+     "y": 134.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    },
+    {
+     "x": 320.0,
+     "y": 222.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "P"
+    }
+   ]
+  }
+ },
+ {
+  "id": "trapez-rownoramienny",
+  "chapter": "planimetria",
+  "section": 8,
+  "title": "Trapez równoramienny",
+  "formula_latex": "x=\\frac{a-b}{2}",
+  "explanation_latex": "<ul><li>Wysokości z końców krótszej podstawy odcinają na dłuższej odcinki długości $x$.</li><li>Ramię: $c^2=h^2+\\left(\\dfrac{a-b}{2}\\right)^2$. Przekątna: $e^2=h^2+\\left(\\dfrac{a+b}{2}\\right)^2$.</li><li>Ma równe kąty przy podstawie, równe przekątne i oś symetrii. Zawsze można na nim opisać okrąg.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 4",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trapez równoramienny ABCD z wysokościami DE i CF poprowadzonymi z końców krótszej podstawy",
+   "svg": "<polygon points=\"80,385 580,385 430,185 230,185\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><line x1=\"80\" y1=\"385\" x2=\"580\" y2=\"385\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"385\" x2=\"430\" y2=\"185\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"430\" y1=\"185\" x2=\"230\" y2=\"185\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"185\" x2=\"80\" y2=\"385\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"230\" y1=\"185\" x2=\"230\" y2=\"385\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"430\" y1=\"185\" x2=\"430\" y2=\"385\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><polyline points=\"230,369 246,369 246,385\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><polyline points=\"430,369 414,369 414,385\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/>",
+   "labels": [
+    {
+     "x": 58.0,
+     "y": 401.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 602.0,
+     "y": 401.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 452.0,
+     "y": 169.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 208.0,
+     "y": 169.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    },
+    {
+     "x": 230.0,
+     "y": 411.5,
+     "size": 28,
+     "color": "#172A46",
+     "text": "E"
+    },
+    {
+     "x": 430.0,
+     "y": 411.5,
+     "size": 28,
+     "color": "#172A46",
+     "text": "F"
+    },
+    {
+     "x": 208.0,
+     "y": 285.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "h"
+    },
+    {
+     "x": 155.0,
+     "y": 415.0,
+     "size": 24,
+     "color": "#B9501A",
+     "text": "(a−b)/2"
+    },
+    {
+     "x": 330.0,
+     "y": 161.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "b"
+    },
+    {
+     "x": 330.0,
+     "y": 445.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "a"
+    }
+   ]
+  }
+ },
+ {
+  "id": "srodki-ramion",
+  "chapter": "planimetria",
+  "section": 8,
+  "title": "Odcinek łączący środki ramion trapezu",
+  "formula_latex": "|EF|=\\frac{a+b}{2}",
+  "explanation_latex": "<ul><li>Jest równoległy do podstaw i dzieli wysokość na połowy.</li><li>Dzieli trapez na dwa trapezy o tej samej wysokości $\\dfrac h2$, ale o różnych polach.</li></ul>",
+  "level": "P",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trapez ABCD z odcinkiem EF łączącym środki ramion",
+   "svg": "<polygon points=\"130,285 430,285 280,185 180,185\" fill=\"#0E7C86\" fill-opacity=\"0.16\" stroke=\"none\"/><polygon points=\"80,385 580,385 430,285 130,285\" fill=\"#B9501A\" fill-opacity=\"0.12\" stroke=\"none\"/><line x1=\"80\" y1=\"385\" x2=\"580\" y2=\"385\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"385\" x2=\"280\" y2=\"185\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"280\" y1=\"185\" x2=\"180\" y2=\"185\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"185\" x2=\"80\" y2=\"385\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"130\" y1=\"285\" x2=\"430\" y2=\"285\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><circle cx=\"130\" cy=\"285\" r=\"5\" fill=\"#172A46\"/><circle cx=\"430\" cy=\"285\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 58.0,
+     "y": 405.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 602.0,
+     "y": 405.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 300.0,
+     "y": 163.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 160.0,
+     "y": 163.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    },
+    {
+     "x": 106.0,
+     "y": 285.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "E"
+    },
+    {
+     "x": 456.0,
+     "y": 285.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "F"
+    },
+    {
+     "x": 330.0,
+     "y": 263.5,
+     "size": 28,
+     "color": "#0E7C86",
+     "text": "P₁"
+    },
+    {
+     "x": 330.0,
+     "y": 355.5,
+     "size": 28,
+     "color": "#B9501A",
+     "text": "P₂"
+    }
+   ]
+  }
+ },
+ {
+  "id": "czworokat-wpisany",
+  "chapter": "planimetria",
+  "section": 9,
+  "title": "Czworokąt wpisany w okrąg",
+  "formula_latex": "\\alpha+\\gamma=\\beta+\\delta=180^\\circ",
+  "explanation_latex": "<ul><li>Na czworokącie wypukłym można opisać okrąg <b>wtedy i tylko wtedy</b>, gdy sumy przeciwległych kątów są równe $180^\\circ$.</li><li>Dowód ($\\Rightarrow$): kąty $\\alpha$ i $\\gamma$ opierają się na łukach, które razem tworzą cały okrąg, więc $\\alpha+\\gamma=\\tfrac12\\cdot360^\\circ$.</li><li>W rachunkach: $\\cos\\gamma=-\\cos\\alpha$ oraz $\\sin\\gamma=\\sin\\alpha$.</li><li>Trapez wpisany w okrąg jest równoramienny, a równoległobok wpisany jest prostokątem.</li></ul>",
+  "level": "R",
+  "basis": "VIII R 1",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Czworokąt ABCD wpisany w okrąg z zaznaczonymi sumami kątów przeciwległych",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"#0E7C86\" fill-opacity=\"0.05\" stroke=\"none\"/><polygon points=\"330,80 128.1,320.6 294.4,486.9 514.3,374.9\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-dasharray=\"9 8\"/><line x1=\"330\" y1=\"80\" x2=\"128.1\" y2=\"320.6\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"128.1\" y1=\"320.6\" x2=\"294.4\" y2=\"486.9\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"294.4\" y1=\"486.9\" x2=\"514.3\" y2=\"374.9\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"514.3\" y1=\"374.9\" x2=\"330\" y2=\"80\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M348 108.8 A34 34 0 0 1 308.1 106\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M270.4 462.8 A34 34 0 0 1 324.7 471.4\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M150 294.6 A34 34 0 0 1 152.2 344.6\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><path d=\"M484 390.3 A34 34 0 0 1 496.2 346\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/>",
+   "labels": [
+    {
+     "x": 330.0,
+     "y": 52.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 102.0,
+     "y": 321.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 294.0,
+     "y": 515.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 540.0,
+     "y": 375.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    }
+   ]
+  }
+ },
+ {
+  "id": "czworokat-opisany",
+  "chapter": "planimetria",
+  "section": 9,
+  "title": "Czworokąt opisany na okręgu",
+  "formula_latex": "a+c=b+d",
+  "explanation_latex": "<ul><li>W czworokąt wypukły można wpisać okrąg <b>wtedy i tylko wtedy</b>, gdy sumy przeciwległych boków są równe.</li><li>Dowód ($\\Rightarrow$): odcinki stycznych z każdego wierzchołka są równe. W obu sumach występują te same cztery odcinki.</li><li>Pole: $P=r\\cdot p$, gdzie $p$ to połowa obwodu. W trapezie opisanym $h=2r$.</li></ul>",
+  "level": "R",
+  "basis": "VIII R 1",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trapez równoramienny ABCD opisany na okręgu o środku I, punkty styczności i odcinki stycznych",
+   "svg": "<polygon points=\"80,410 580,410 392.5,160 267.5,160\" fill=\"#0E7C86\" fill-opacity=\"0.07\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"125\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"125\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"5\"/><line x1=\"80\" y1=\"410\" x2=\"580\" y2=\"410\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"580\" y1=\"410\" x2=\"392.5\" y2=\"160\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"392.5\" y1=\"160\" x2=\"267.5\" y2=\"160\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"267.5\" y1=\"160\" x2=\"80\" y2=\"410\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><circle cx=\"330\" cy=\"285\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 58.0,
+     "y": 426.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 602.0,
+     "y": 426.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 414.0,
+     "y": 144.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 246.0,
+     "y": 144.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    },
+    {
+     "x": 330.0,
+     "y": 263.5,
+     "size": 28,
+     "color": "#172A46",
+     "text": "I"
+    },
+    {
+     "x": 124.0,
+     "y": 392.0,
+     "size": 26,
+     "color": "#B9501A",
+     "text": "x"
+    },
+    {
+     "x": 540.0,
+     "y": 392.0,
+     "size": 26,
+     "color": "#B9501A",
+     "text": "y"
+    },
+    {
+     "x": 357.0,
+     "y": 184.0,
+     "size": 26,
+     "color": "#B9501A",
+     "text": "z"
+    },
+    {
+     "x": 303.0,
+     "y": 184.0,
+     "size": 26,
+     "color": "#B9501A",
+     "text": "t"
+    }
+   ]
+  }
+ },
+ {
+  "id": "ptolemeusz",
+  "chapter": "planimetria",
+  "section": 9,
+  "title": "Twierdzenie Ptolemeusza",
+  "formula_latex": "|AC|\\cdot|BD|=|AB|\\cdot|CD|+|BC|\\cdot|AD|",
+  "explanation_latex": "<ul><li>Zachodzi w czworokącie <b>wpisanym w okrąg</b>: iloczyn przekątnych jest sumą iloczynów przeciwległych boków.</li><li>Dla prostokąta daje twierdzenie Pitagorasa.</li></ul>",
+  "level": "+",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Czworokąt ABCD wpisany w okrąg z zaznaczonymi sumami kątów przeciwległych",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"#0E7C86\" fill-opacity=\"0.05\" stroke=\"none\"/><polygon points=\"330,80 128.1,320.6 294.4,486.9 514.3,374.9\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-dasharray=\"9 8\"/><line x1=\"330\" y1=\"80\" x2=\"128.1\" y2=\"320.6\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"128.1\" y1=\"320.6\" x2=\"294.4\" y2=\"486.9\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"294.4\" y1=\"486.9\" x2=\"514.3\" y2=\"374.9\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"514.3\" y1=\"374.9\" x2=\"330\" y2=\"80\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M348 108.8 A34 34 0 0 1 308.1 106\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M270.4 462.8 A34 34 0 0 1 324.7 471.4\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M150 294.6 A34 34 0 0 1 152.2 344.6\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/><path d=\"M484 390.3 A34 34 0 0 1 496.2 346\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3.5\"/>",
+   "labels": [
+    {
+     "x": 330.0,
+     "y": 52.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 102.0,
+     "y": 321.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 294.0,
+     "y": 515.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 540.0,
+     "y": 375.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "D"
+    }
+   ]
+  }
+ },
+ {
+  "id": "foremne-katy",
+  "chapter": "planimetria",
+  "section": 10,
+  "title": "Wielokąt foremny: kąty i przekątne",
+  "formula_latex": "\\alpha=\\frac{(n-2)\\cdot180^\\circ}{n}",
+  "explanation_latex": "<ul><li>Kąt środkowy i kąt zewnętrzny mają po $\\dfrac{360^\\circ}{n}$.</li><li>Liczba przekątnych $n$-kąta wypukłego: $\\dfrac{n(n-3)}{2}$.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 3",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Sześciokąt foremny z okręgiem opisanym, wpisanym i trójkątem prostokątnym utworzonym z promieni R, r i połowy boku",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"#0E7C86\" fill-opacity=\"0.03\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"177.5\" fill=\"#B9501A\" fill-opacity=\"0.04\" stroke=\"none\"/><polygon points=\"535,285 432.5,107.5 227.5,107.5 125,285 227.5,462.5 432.5,462.5\" fill=\"#0E7C86\" fill-opacity=\"0.07\" stroke=\"none\"/><polygon points=\"330,285 535,285 432.5,107.5\" fill=\"#B9501A\" fill-opacity=\"0.14\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-dasharray=\"9 8\"/><circle cx=\"330\" cy=\"285\" r=\"177.5\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"5\"/><line x1=\"535\" y1=\"285\" x2=\"432.5\" y2=\"107.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"432.5\" y1=\"107.5\" x2=\"227.5\" y2=\"107.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"227.5\" y1=\"107.5\" x2=\"125\" y2=\"285\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"125\" y1=\"285\" x2=\"227.5\" y2=\"462.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"227.5\" y1=\"462.5\" x2=\"432.5\" y2=\"462.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"432.5\" y1=\"462.5\" x2=\"535\" y2=\"285\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"285\" x2=\"535\" y2=\"285\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"285\" x2=\"432.5\" y2=\"107.5\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"285\" x2=\"483.8\" y2=\"196.2\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><polyline points=\"475.8,182.4 461.9,190.4 469.9,204.2\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><circle cx=\"330\" cy=\"285\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 312.0,
+     "y": 307.0,
+     "size": 26,
+     "color": "#172A46",
+     "text": "O"
+    },
+    {
+     "x": 355.0,
+     "y": 185.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "R"
+    },
+    {
+     "x": 422.0,
+     "y": 258.0,
+     "size": 26,
+     "color": "#B9501A",
+     "text": "r"
+    },
+    {
+     "x": 514.0,
+     "y": 177.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "a"
+    }
+   ]
+  }
+ },
+ {
+  "id": "foremne-promienie",
+  "chapter": "planimetria",
+  "section": 10,
+  "title": "Wielokąt foremny: promienie, bok i pole",
+  "formula_latex": "a=2R\\sin\\frac{180^\\circ}{n}\\qquad r=R\\cos\\frac{180^\\circ}{n}",
+  "explanation_latex": "<ul><li>Wszystko wynika z trójkąta prostokątnego o bokach $R$, $r$, $\\dfrac a2$ i kącie $\\dfrac{180^\\circ}{n}$ przy środku.</li><li>Pole: $P=\\tfrac12nar$. Sześciokąt: $R=a$, $r=\\dfrac{a\\sqrt3}{2}$, $P=\\dfrac{3a^2\\sqrt3}{2}$.</li></ul>",
+  "level": "P",
+  "basis": "VIII P 3",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Sześciokąt foremny z okręgiem opisanym, wpisanym i trójkątem prostokątnym utworzonym z promieni R, r i połowy boku",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"#0E7C86\" fill-opacity=\"0.03\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"177.5\" fill=\"#B9501A\" fill-opacity=\"0.04\" stroke=\"none\"/><polygon points=\"535,285 432.5,107.5 227.5,107.5 125,285 227.5,462.5 432.5,462.5\" fill=\"#0E7C86\" fill-opacity=\"0.07\" stroke=\"none\"/><polygon points=\"330,285 535,285 432.5,107.5\" fill=\"#B9501A\" fill-opacity=\"0.14\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-dasharray=\"9 8\"/><circle cx=\"330\" cy=\"285\" r=\"177.5\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"5\"/><line x1=\"535\" y1=\"285\" x2=\"432.5\" y2=\"107.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"432.5\" y1=\"107.5\" x2=\"227.5\" y2=\"107.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"227.5\" y1=\"107.5\" x2=\"125\" y2=\"285\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"125\" y1=\"285\" x2=\"227.5\" y2=\"462.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"227.5\" y1=\"462.5\" x2=\"432.5\" y2=\"462.5\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"432.5\" y1=\"462.5\" x2=\"535\" y2=\"285\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"285\" x2=\"535\" y2=\"285\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"285\" x2=\"432.5\" y2=\"107.5\" stroke=\"#0E7C86\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"285\" x2=\"483.8\" y2=\"196.2\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><polyline points=\"475.8,182.4 461.9,190.4 469.9,204.2\" fill=\"none\" stroke=\"#172A46\" stroke-width=\"3\"/><circle cx=\"330\" cy=\"285\" r=\"5\" fill=\"#172A46\"/>",
+   "labels": [
+    {
+     "x": 312.0,
+     "y": 307.0,
+     "size": 26,
+     "color": "#172A46",
+     "text": "O"
+    },
+    {
+     "x": 355.0,
+     "y": 185.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "R"
+    },
+    {
+     "x": 422.0,
+     "y": 258.0,
+     "size": 26,
+     "color": "#B9501A",
+     "text": "r"
+    },
+    {
+     "x": 514.0,
+     "y": 177.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "a"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pole-sinus",
+  "chapter": "planimetria",
+  "section": 11,
+  "title": "Pole trójkąta z sinusem",
+  "formula_latex": "P=\\tfrac12ab\\sin\\gamma",
+  "explanation_latex": "<ul><li>$\\gamma$ to kąt <b>między</b> bokami $a$ i $b$.</li><li>Pole czworokąta licz jako sumę pól dwóch trójkątów, na które dzieli go przekątna.</li></ul>",
+  "level": "P",
+  "basis": "VII P 3",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt ABC z oznaczonymi bokami a, b, c i kątami α, β, γ oraz okręgiem opisanym",
+   "svg": "<circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"#0E7C86\" fill-opacity=\"0.03\" stroke=\"none\"/><polygon points=\"139.7,361.1 520.3,361.1 253.9,94.7\" fill=\"#0E7C86\" fill-opacity=\"0.08\" stroke=\"none\"/><circle cx=\"330\" cy=\"285\" r=\"205\" fill=\"none\" stroke=\"#0E7C86\" stroke-width=\"3\" stroke-dasharray=\"9 8\"/><line x1=\"139.7\" y1=\"361.1\" x2=\"520.3\" y2=\"361.1\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"520.3\" y1=\"361.1\" x2=\"253.9\" y2=\"94.7\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"253.9\" y1=\"94.7\" x2=\"139.7\" y2=\"361.1\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M173.7 361.1 A34 34 0 0 0 153.1 329.9\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M496.3 337.1 A34 34 0 0 0 486.3 361.1\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/><path d=\"M242 122.2 A30 30 0 0 0 275.1 115.9\" fill=\"none\" stroke=\"#B9501A\" stroke-width=\"3.5\"/>",
+   "labels": [
+    {
+     "x": 118.0,
+     "y": 377.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 542.0,
+     "y": 377.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 254.0,
+     "y": 67.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 370.0,
+     "y": 245.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "a"
+    },
+    {
+     "x": 175.0,
+     "y": 218.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "b"
+    },
+    {
+     "x": 330.0,
+     "y": 385.0,
+     "size": 26,
+     "color": "#0E7C86",
+     "text": "c"
+    }
+   ]
+  }
+ },
+ {
+  "id": "pole-dwa-sposoby",
+  "chapter": "planimetria",
+  "section": 11,
+  "title": "Pole liczone na dwa sposoby",
+  "formula_latex": "\\tfrac12ah_a=\\tfrac12bh_b=\\tfrac12ch_c",
+  "explanation_latex": "<ul><li>Zapisz to samo pole dwoma wzorami i porównaj. Tak wyznaczysz wysokość, promień albo długość dwusiecznej.</li><li>Dwusieczna kąta $\\gamma$: z $\\tfrac12ab\\sin\\gamma=\\tfrac12al\\sin\\dfrac{\\gamma}{2}+\\tfrac12bl\\sin\\dfrac{\\gamma}{2}$ wynika $l=\\dfrac{2ab\\cos\\frac{\\gamma}{2}}{a+b}$.</li></ul>",
+  "level": "P",
+  "figure": null
+ },
+ {
+  "id": "heron",
+  "chapter": "planimetria",
+  "section": 11,
+  "title": "Wzór Herona",
+  "formula_latex": "P=\\sqrt{p(p-a)(p-b)(p-c)}",
+  "explanation_latex": "<ul><li>$p$ to połowa obwodu. Wygodny, gdy znasz trzy boki.</li><li>Bez tego wzoru: policz cosinus z twierdzenia cosinusów, potem sinus z jedynki trygonometrycznej i pole z $\\tfrac12ab\\sin\\gamma$.</li></ul>",
+  "level": "+",
+  "figure": null
+ },
+ {
+  "id": "dowod",
+  "chapter": "planimetria",
+  "section": 12,
+  "title": "Jak pisać dowód geometryczny",
+  "formula_latex": "\\text{dane}\\to\\text{konstrukcja}\\to\\text{rachunek}\\to\\text{teza}",
+  "explanation_latex": "<ul><li>Zapisz założenia i tezę. Każdą równość uzasadnij nazwanym twierdzeniem.</li><li>Główne strategie: trójkąty podobne, pola na dwa sposoby, kąty wpisane, odcinki stycznych, twierdzenie sinusów lub cosinusów.</li><li>Nie zakładaj tego, co masz udowodnić, i nie odczytuj własności z rysunku.</li><li>Przykład: w trójkącie równobocznym suma odległości punktu wewnętrznego od boków jest równa wysokości, bo $\\tfrac12ax+\\tfrac12ay+\\tfrac12az=\\tfrac12ah$.</li></ul>",
+  "task_kind": "dowód",
+  "level": "P",
+  "basis": "VIII P 11",
+  "figure": {
+   "w": 660,
+   "h": 570,
+   "alt": "Trójkąt równoboczny z punktem P wewnątrz i odległościami x, y, z od boków",
+   "svg": "<polygon points=\"93.3,490 566.7,490 330,80\" fill=\"#0E7C86\" fill-opacity=\"0.07\" stroke=\"none\"/><line x1=\"93.3\" y1=\"490\" x2=\"566.7\" y2=\"490\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"566.7\" y1=\"490\" x2=\"330\" y2=\"80\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"330\" y1=\"80\" x2=\"93.3\" y2=\"490\" stroke=\"#172A46\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"322.1\" y1=\"355.9\" x2=\"322.1\" y2=\"490\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"322.1\" y1=\"355.9\" x2=\"447.5\" y2=\"283.5\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"322.1\" y1=\"355.9\" x2=\"208.6\" y2=\"290.3\" stroke=\"#B9501A\" stroke-width=\"5\" stroke-linecap=\"round\"/><line x1=\"322.1\" y1=\"355.9\" x2=\"93.3\" y2=\"490\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"322.1\" y1=\"355.9\" x2=\"566.7\" y2=\"490\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><line x1=\"322.1\" y1=\"355.9\" x2=\"330\" y2=\"80\" stroke=\"#7C879B\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-dasharray=\"9 8\"/><circle cx=\"322.1\" cy=\"355.9\" r=\"6\" fill=\"#B9501A\"/>",
+   "labels": [
+    {
+     "x": 71.0,
+     "y": 506.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "A"
+    },
+    {
+     "x": 589.0,
+     "y": 506.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "B"
+    },
+    {
+     "x": 330.0,
+     "y": 52.0,
+     "size": 32,
+     "color": "#172A46",
+     "text": "C"
+    },
+    {
+     "x": 348.0,
+     "y": 382.0,
+     "size": 32,
+     "color": "#B9501A",
+     "text": "P"
+    },
+    {
+     "x": 300.0,
+     "y": 423.0,
+     "size": 26,
+     "color": "#B9501A",
+     "text": "x"
+    },
+    {
+     "x": 374.0,
+     "y": 301.0,
+     "size": 26,
+     "color": "#B9501A",
+     "text": "y"
+    },
+    {
+     "x": 276.0,
+     "y": 304.0,
+     "size": 26,
+     "color": "#B9501A",
+     "text": "z"
+    }
+   ]
+  }
+ },
+ {
+  "id": "trygonometria-prostokatny",
+  "chapter": "trygonometria",
+  "title": "Funkcje trygonometryczne w trójkącie prostokątnym",
+  "formula_latex": "\\sin\\alpha=\\frac ac\\quad\\cos\\alpha=\\frac bc\\quad\\operatorname{tg}\\alpha=\\frac ab",
+  "explanation_latex": "<ul><li>$a$ leży naprzeciw kąta $\\alpha$, $b$ przy nim, a $c$ to przeciwprostokątna.</li><li>Jedynka trygonometryczna: $\\sin^2\\alpha+\\cos^2\\alpha=1$.</li></ul>",
+  "level": "P",
+  "basis": "VII P 4",
+  "figure": null
+ },
+ {
+  "id": "trygonometria-sumy",
+  "chapter": "trygonometria",
+  "title": "Funkcje sumy, różnicy i podwojonego kąta",
+  "formula_latex": "\\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta",
+  "explanation_latex": "<ul><li>$\\sin2\\alpha=2\\sin\\alpha\\cos\\alpha$ oraz $\\cos2\\alpha=\\cos^2\\alpha-\\sin^2\\alpha$.</li><li>$\\operatorname{tg}2\\alpha=\\dfrac{2\\operatorname{tg}\\alpha}{1-\\operatorname{tg}^2\\alpha}$. Przydaje się, gdy środek okręgu leży na dwusiecznej i znasz tangens połowy kąta.</li></ul>",
+  "level": "R",
+  "basis": "VII R 5",
+  "figure": null
+ },
+ {
+  "id": "rownanie-kwadratowe",
+  "chapter": "rownania",
+  "title": "Równanie kwadratowe",
+  "formula_latex": "x=\\frac{-b\\pm\\sqrt{\\Delta}}{2a},\\quad\\Delta=b^2-4ac",
+  "explanation_latex": "<ul><li>W geometrii odrzuć rozwiązania niespełniające warunków, np. ujemną długość, i zapisz dlaczego.</li><li>Wzory Viète’a (R): $x_1+x_2=-\\dfrac ba$, $x_1x_2=\\dfrac ca$.</li></ul>",
+  "level": "P",
+  "basis": "III P 4",
+  "figure": null
+ },
+ {
+  "id": "wzory-skroconego-mnozenia",
+  "chapter": "wyrazenia",
+  "title": "Wzory skróconego mnożenia",
+  "formula_latex": "(a+b)^2=a^2+2ab+b^2",
+  "explanation_latex": "<ul><li>Znając $a^2+b^2$ i $ab$, dostajesz od razu $a+b$ bez wyznaczania $a$ i $b$ (dla liczb dodatnich).</li></ul>",
+  "level": "P",
+  "basis": "II P 1",
+  "figure": null
+ }
+]
