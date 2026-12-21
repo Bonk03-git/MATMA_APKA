@@ -18,7 +18,15 @@
    "R": [
     "wzór na zamianę podstawy logarytmu"
    ]
-  }
+  },
+  "sections": [
+   "Liczby rzeczywiste i dowody",
+   "Podzielność",
+   "Potęgi i pierwiastki",
+   "Przedziały i wartość bezwzględna",
+   "Procenty i procent składany",
+   "Logarytmy"
+  ]
  },
  {
   "id": "wyrazenia",
@@ -39,7 +47,14 @@
     "wzory na $a^3\\pm b^3$, $a^n-b^n$, $(a+b)^n$ i $(a-b)^n$",
     "dodawanie i odejmowanie wyrażeń wymiernych"
    ]
-  }
+  },
+  "sections": [
+   "Wzory skróconego mnożenia i przekształcenia",
+   "Działania na wielomianach",
+   "Dzielenie i rozkład wielomianów",
+   "Wyrażenia wymierne",
+   "Symbol Newtona i dwumian"
+  ]
  },
  {
   "id": "rownania",
@@ -62,7 +77,15 @@
     "równania wielomianowe sprowadzalne do kwadratowych, w tym dwukwadratowe",
     "równania wymierne $\\dfrac{V(x)}{W(x)}=0$ w postaci iloczynowej"
    ]
-  }
+  },
+  "sections": [
+   "Przekształcenia i równania liniowe",
+   "Równania i nierówności kwadratowe",
+   "Równania i nierówności wielomianowe",
+   "Równania i nierówności wymierne",
+   "Wartość bezwzględna w równaniach",
+   "Wzory Viète’a i parametr"
+  ]
  },
  {
   "id": "uklady",
@@ -76,7 +99,12 @@
    "R": [
     "układy równań liniowych i kwadratowych z dwiema niewiadomymi"
    ]
-  }
+  },
+  "sections": [
+   "Układy równań liniowych",
+   "Zadania tekstowe",
+   "Układy z równaniem kwadratowym"
+  ]
  },
  {
   "id": "funkcje",
@@ -104,7 +132,17 @@
     "złożenia funkcji",
     "dowodzenie monotoniczności funkcji zadanej wzorem"
    ]
-  }
+  },
+  "sections": [
+   "Pojęcie funkcji",
+   "Własności funkcji",
+   "Funkcja liniowa",
+   "Funkcja kwadratowa",
+   "Przekształcenia wykresów",
+   "Proporcjonalność odwrotna",
+   "Funkcja wykładnicza i logarytmiczna",
+   "Złożenie i dowody monotoniczności"
+  ]
  },
  {
   "id": "ciagi",
@@ -124,7 +162,15 @@
     "granice ciągów, twierdzenia o działaniach na granicach i o trzech ciągach",
     "zbieżne szeregi geometryczne i ich suma"
    ]
-  }
+  },
+  "sections": [
+   "Pojęcie ciągu",
+   "Ciąg arytmetyczny",
+   "Ciąg geometryczny",
+   "Ciągi w zadaniach",
+   "Granice ciągów",
+   "Szereg geometryczny"
+  ]
  },
  {
   "id": "trygonometria",
@@ -147,7 +193,16 @@
     "twierdzenie sinusów",
     "rozwiązywanie trójkątów"
    ]
-  }
+  },
+  "sections": [
+   "Trójkąt prostokątny",
+   "Kąty od 0° do 180°",
+   "Miara łukowa i dowolny kąt",
+   "Wykresy i okresowość",
+   "Wzory trygonometryczne",
+   "Równania trygonometryczne",
+   "Rozwiązywanie trójkątów"
+  ]
  },
  {
   "id": "planimetria",
@@ -206,7 +261,16 @@
     "wektory: współrzędne, długość, dodawanie, mnożenie przez liczbę",
     "prosta prostopadła do danej i prosta styczna do okręgu"
    ]
-  }
+  },
+  "sections": [
+   "Punkty i odcinki",
+   "Równanie prostej",
+   "Wzajemne położenie prostych",
+   "Równanie okręgu",
+   "Okrąg i prosta, dwa okręgi",
+   "Symetrie",
+   "Wektory"
+  ]
  },
  {
   "id": "stereometria",
@@ -225,7 +289,16 @@
     "twierdzenie o prostej prostopadłej do płaszczyzny i o trzech prostopadłych",
     "przekroje sześcianu i ostrosłupów prawidłowych oraz ich pola"
    ]
-  }
+  },
+  "sections": [
+   "Proste i płaszczyzny w przestrzeni",
+   "Kąty w bryłach",
+   "Graniastosłupy",
+   "Ostrosłupy",
+   "Bryły obrotowe",
+   "Objętość, pole i podobieństwo",
+   "Przekroje"
+  ]
  },
  {
   "id": "kombinatoryka",
@@ -240,7 +313,12 @@
     "permutacje, kombinacje i wariacje",
     "symbol Newtona w zadaniach kombinatorycznych"
    ]
-  }
+  },
+  "sections": [
+   "Reguły zliczania",
+   "Permutacje i wariacje",
+   "Kombinacje"
+  ]
  },
  {
   "id": "prawdopodobienstwo",
@@ -255,7 +333,13 @@
     "prawdopodobieństwo warunkowe, całkowite i wzór Bayesa",
     "schemat Bernoullego"
    ]
-  }
+  },
+  "sections": [
+   "Prawdopodobieństwo klasyczne",
+   "Prawdopodobieństwo warunkowe i całkowite",
+   "Schemat Bernoullego",
+   "Statystyka"
+  ]
  },
  {
   "id": "rozniczkowy",
@@ -273,6 +357,12 @@
     "pochodna a monotoniczność funkcji",
     "zadania optymalizacyjne z pochodną"
    ]
-  }
+  },
+  "sections": [
+   "Optymalizacja z funkcją kwadratową",
+   "Granica i ciągłość funkcji",
+   "Pochodna",
+   "Zastosowania pochodnej"
+  ]
  }
 ]
