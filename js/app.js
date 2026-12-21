@@ -30,11 +30,11 @@ const basisText = b => {
   return `${part === 'dowody' ? 'lista twierdzeń z dowodami' : `dział ${part}`}, ${LEVEL[scope]}, pkt ${point}`;
 };
 // skróty do działów na górze zakładki; działy bez treści są wyszarzone
-const chapterNav = (tab, count) => `<nav class="toc" aria-label="Działy"><ol>${chapters.map(ch => {
+const chapterNav = (tab, count, current) => `<nav class="toc" aria-label="Działy"><ol>${chapters.map(ch => {
   const n = count(ch);
   if (!n && tab === 'haki') return `<li><span class="none">${esc(chName(ch))}</span></li>`;
-  return `<li><a href="#/${tab}?dzial=${ch.id}"${n ? '' : ' class="none"'}>${esc(chName(ch))}${n ? ` <span>(${n})</span>` : ''}</a></li>`;
-}).join('')}</ol></nav>`;
+  return `<li><a href="#/${tab}?dzial=${ch.id}"${n ? '' : ' class="none"'}${ch.id === current ? ' aria-current="true"' : ''}>${esc(chName(ch))}${n ? ` <span>(${n})</span>` : ''}</a></li>`;
+}).join('')}</ol>${current ? `<p class="all"><a href="#/${tab}">← Wszystkie działy</a></p>` : ''}</nav>`;
 
 /* ---------- zależności liczone z tasks.concepts ---------- */
 const practice = c => c.task_kind ? [] : tasks.filter(t => t.concepts.length === 1 && t.concepts[0] === c.id);
@@ -82,13 +82,13 @@ function groups() {   // wszystkie działy w kolejności z podstawy, podzielone 
 }
 const ordered = () => groups().flatMap(g => g.secs.flatMap(s => s.items));
 
-function theoryIndex() {
+function theoryIndex(dzial) {   // dzial: pokaż tylko ten dział
   const link = c => `<li><a href="#/teoria/${c.id}"><span class="nm">${badge(c)} <span>${esc(c.title)}</span></span><span class="ct">${nTasks(practice(c).length + challenges(c).length)}</span></a></li>`;
   const req = (ch, l) => `<h4>${badge({ level: l })} ${LEVEL[l]}</h4><ol>${ch.requirements[l].map(t => `<li>${rich(t)}</li>`).join('')}</ol>`;
   return `<h1>Teoria</h1>
   <p class="lead">Działy są ułożone jak w podstawie programowej. Wybierz zagadnienie: znajdziesz w nim krótkie wyjaśnienie i zadania, w których jest potrzebne.</p>
-  ${legend}${chapterNav('teoria', ch => concepts.filter(c => c.chapter === ch.id).length)}
-  ${groups().map(({ ch, secs }) => `<section class="chapter" id="d-${ch.id}"><h2>${esc(chName(ch))}</h2>
+  ${legend}${chapterNav('teoria', ch => concepts.filter(c => c.chapter === ch.id).length, chapter.has(dzial) ? dzial : null)}
+  ${groups().filter(g => !chapter.has(dzial) || g.ch.id === dzial).map(({ ch, secs }) => `<section class="chapter" id="d-${ch.id}"><h2>${esc(chName(ch))}</h2>
     ${secs.length ? `<div class="sections">${secs.map(s => `<section class="section">${s.title ? `<h3>${esc(s.title)}</h3>` : ''}<ul>${s.items.map(link).join('')}</ul></section>`).join('')}</div>` : '<p class="mute">Zagadnienia w przygotowaniu.</p>'}
     <details><summary>Czego wymaga podstawa programowa</summary><div class="req"><div>${req(ch, 'P')}</div><div>${req(ch, 'R')}</div></div></details>
   </section>`).join('')}
@@ -158,12 +158,12 @@ const hookCard = h => `<article class="hook" id="h-${h.id}"><div class="split${h
   ${h.concepts.length ? `<p class="rel">Zagadnienia: ${h.concepts.map(id => `<a href="#/teoria/${id}">${esc(concept.get(id).title)}</a>`).join(', ')}</p>` : ''}
   ${h.tasks.length ? `<p class="rel">Użyj w: ${h.tasks.map(id => `<a href="#/zadania/${id}">${esc(taskName(tasks.find(t => t.id === id)))}</a>`).join('; ')}</p>` : ''}
 </div>${figure(h.figure)}</div></article>`;
-function hooksPage() {   // działy jak w podstawie, w dziale kolejność podrozdziałów
+function hooksPage(dzial) {   // dzial: pokaż tylko ten dział   // działy jak w podstawie, w dziale kolejność podrozdziałów
   const sec = h => Math.min(99, ...h.concepts.map(id => concept.get(id)).filter(c => c.chapter === h.chapter && c.section).map(c => c.section));
   const of = ch => hooks.filter(h => h.chapter === ch.id).sort((a, b) => sec(a) - sec(b));
   return `<h1>Haki</h1><p class="lead">Zależności, które skracają rozwiązanie. Każdy hak ma uzasadnienie. Na maturze je zapisz.</p>
-  ${legend}${chapterNav('haki', ch => of(ch).length)}
-  ${chapters.filter(ch => of(ch).length).map(ch => `<section class="chapter" id="d-${ch.id}"><h2>${esc(chName(ch))}</h2>${of(ch).map(hookCard).join('')}</section>`).join('')}`;
+  ${legend}${chapterNav('haki', ch => of(ch).length, chapter.has(dzial) ? dzial : null)}
+  ${chapters.filter(ch => of(ch).length && (!chapter.has(dzial) || ch.id === dzial)).map(ch => `<section class="chapter" id="d-${ch.id}"><h2>${esc(chName(ch))}</h2>${of(ch).map(hookCard).join('')}</section>`).join('')}`;
 }
 
 /* ---------- Tablica ---------- */
@@ -183,16 +183,16 @@ function route(first) {
   let html, title;
   if (!tab || tab === 'teoria') {
     const c = concept.get(id);
-    html = c ? theoryPage(c) : id ? notFound() : theoryIndex(); title = c?.title ?? 'Teoria';
+    const dz = new URLSearchParams(query).get('dzial');
+    html = c ? theoryPage(c) : id ? notFound() : theoryIndex(dz); title = c?.title ?? (chapter.has(dz) ? chName(chapter.get(dz)) : 'Teoria');
   } else if (tab === 'zadania') {
     const t = tasks.find(x => x.id === id);
     html = t ? taskPage(t) : id ? notFound() : tasksPage(new URLSearchParams(query)); title = t ? taskName(t) : 'Zadania';
-  } else if (tab === 'haki') { html = hooksPage(); title = 'Haki'; } else if (tab === 'tablica') { html = boardPage(); title = 'Tablica'; } else { html = notFound(); title = 'Brak strony'; }
+  } else if (tab === 'haki') { const dz = new URLSearchParams(query).get('dzial'); html = hooksPage(dz); title = chapter.has(dz) ? `Haki: ${chName(chapter.get(dz))}` : 'Haki'; } else if (tab === 'tablica') { html = boardPage(); title = 'Tablica'; } else { html = notFound(); title = 'Brak strony'; }
   main.innerHTML = html;
   document.title = `${title} · Matura rozszerzona z matematyki`;
   for (const a of document.querySelectorAll('nav a')) a.dataset.tab === (tab || 'teoria') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
-  const dzial = !id && tab !== 'zadania' && new URLSearchParams(query).get('dzial');
-  const target = tab === 'haki' && id ? document.getElementById(`h-${id}`) : dzial ? document.getElementById(`d-${dzial}`) : null;
+  const target = tab === 'haki' && id ? document.getElementById(`h-${id}`) : null;   // wybrany dział jest jedynym na stronie, więc bez przewijania
   if (target) target.scrollIntoView(); else scrollTo(0, 0);
   if (first !== true) main.focus({ preventScroll: true });
 }

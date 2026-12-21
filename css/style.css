@@ -56,6 +56,8 @@ h1 .lvl{font-size:1.1rem}
 .toc ol{list-style:none;margin:0;padding:0;columns:3;column-gap:32px}
 .toc li{break-inside:avoid;padding:3px 0;line-height:1.4}
 .toc .none{color:var(--mute)}
+.toc a[aria-current]{font-weight:700;color:var(--navy);text-decoration:none}
+.toc .all{margin:8px 0 0}
 .chapter{scroll-margin-top:72px}
 .chapter>h2{border-top:3px solid var(--navy);padding-top:16px;margin-top:40px}
 .section:not(:has(h3)) ul{border-top:1px solid var(--line)}
